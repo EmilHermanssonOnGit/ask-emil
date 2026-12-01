@@ -18,18 +18,6 @@ he/him · Stockholm · www.linkedin.com/in/emil-hermansson
 - He likes to build his own things, and is open to starting a company or taking the right job.
 - The game company continues next to other work.
 
-## Less expected
-
-- Ran a haymaking business in the bogs of Norrbotten.
-- Was a group leader on a main battle tank, the Stridsvagn 122, in basic military training.
-- Founded an international group for electric skateboards that passed 3,000 members.
-
-## Interests
-
-- Music: has produced his own for about 15 years, with some of it on Spotify, and plays piano and guitar.
-- Building things: a microcontroller board, camera drones, a home-automation server and a robot arm.
-- 3D printing, game mods and taking consumer electronics apart.
-
 ## Common questions
 
 - **How much experience does he have?** Full-time software work since 2023, first at Axis and then at Klarna. Before that, part-time testing and teaching from 2022.

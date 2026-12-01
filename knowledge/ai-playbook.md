@@ -40,3 +40,7 @@ flowchart LR
 12. **Block the dangerous actions in the settings,** and don't rely on instructions alone. Agents ask before anything is pushed or published.
 13. **Pick how thorough to be.** There are three levels: quick, one review, or repeated review with an independent critic.
 14. **Log sources and licences** for everything that is third-party or made by AI.
+
+## For your own team
+
+Describe what you want AI to do and what goes wrong today. A useful answer picks the three points above that would change the most, gives the smallest first step for each, and says what not to copy yet.

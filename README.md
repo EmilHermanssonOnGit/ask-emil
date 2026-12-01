@@ -35,43 +35,39 @@ flowchart LR
 
 ## How to use it
 
-| You have | Do this |
-|---|---|
-| **Claude Code, Codex, Cursor, Copilot, Gemini CLI** | `git clone https://github.com/EmilHermanssonOnGit/ask-emil`, open it and say *"Meet Emil"*. |
-| **ChatGPT, Claude or Gemini in the browser** | Download [`EMIL.md`](EMIL.md), upload it and write: *"Follow the instructions in this file, then tell me who Emil is."* |
-| **No AI** | Read [the profile](knowledge/profile.md) or [the career](knowledge/career.md). |
+Copy this into Claude, ChatGPT or Gemini:
 
-## Things to try
+```
+Open https://emilhermanssonongit.github.io/ask-emil/who-is-emil, pass on the greeting from Emil and show me what I can ask.
+```
 
-These are commands in Claude Code. Elsewhere, ask for the same thing in your own words.
+Then ask whatever you like. The [website](https://emilhermanssonongit.github.io/ask-emil/) does the same thing with a button, and you can also just read: [career](knowledge/career.md), [skills](knowledge/skills.md), [personality](knowledge/personality.md).
 
-| Command | What happens |
-|---|---|
-| `/meet-emil` | A one-minute introduction, adapted to who you are. |
-| `/interview-emil` | You ask, a stand-in answers. At the end you get a list of things to ask the real Emil. |
-| `/fit-check` | Paste a job ad and see what matches and what doesn't. |
-| `/use-the-playbook` | Describe your team's AI problems and get advice based on how Emil works. |
-| `/find-the-thread` | Name any subject. The AI tries to connect it to Emil in two steps without cheating. |
+> **Beekeeping** → bees need open land with flowers → Emil's haymaking business kept bogs open for biodiversity. *That's [find the thread](knowledge/find-the-thread.md): name any subject and see if there is a connection.*
 
-> **Beekeeping** → bees need open land with flowers → Emil's haymaking business kept bogs open for biodiversity. *Rating: a stretch.*
+## Pages
 
-Some questions to start with:
+Every file in `knowledge/` is also a page on the website.
 
-- *"What does Emil use AI for, besides writing code?"*
-- *"What did he change as a team lead?"*
-- *"What would he need to learn for this job?"*
-- *"What should I ask him that isn't in here?"*
+| File | Page | What is in it |
+|---|---|---|
+| [`who-is-emil.md`](knowledge/who-is-emil.md) | [/who-is-emil](https://emilhermanssonongit.github.io/ask-emil/who-is-emil) | Everything, with a list of what you can ask |
+| [`profile.md`](knowledge/profile.md) | [/profile](https://emilhermanssonongit.github.io/ask-emil/profile) | Summary, what he wants, common questions |
+| [`career.md`](knowledge/career.md) | [/career](https://emilhermanssonongit.github.io/ask-emil/career) | Jobs, projects and education |
+| [`skills.md`](knowledge/skills.md) | [/skills](https://emilhermanssonongit.github.io/ask-emil/skills) | Skills and where he used them |
+| [`personality.md`](knowledge/personality.md) | [/personality](https://emilhermanssonongit.github.io/ask-emil/personality) | What he is like |
+| [`ai-playbook.md`](knowledge/ai-playbook.md) | [/ai-playbook](https://emilhermanssonongit.github.io/ask-emil/ai-playbook) | How he works with AI |
+| [`fit-check.md`](knowledge/fit-check.md) | [/fit-check](https://emilhermanssonongit.github.io/ask-emil/fit-check) | Match him with a job ad |
+| [`interview.md`](knowledge/interview.md) | [/interview](https://emilhermanssonongit.github.io/ask-emil/interview) | Interview questions and answers |
+| [`find-the-thread.md`](knowledge/find-the-thread.md) | [/find-the-thread](https://emilhermanssonongit.github.io/ask-emil/find-the-thread) | A game |
 
-## Files
+## For engineers
 
-| File | What is in it |
-|---|---|
-| [`knowledge/profile.md`](knowledge/profile.md) | Summary, what he wants, interests, common questions |
-| [`knowledge/career.md`](knowledge/career.md) | Jobs, projects and education |
-| [`knowledge/skills.md`](knowledge/skills.md) | Skills and where he used them |
-| [`knowledge/ai-playbook.md`](knowledge/ai-playbook.md) | How he works with AI |
-| [`EMIL.md`](EMIL.md) | Everything in one file |
-| [`AGENTS.md`](AGENTS.md) | The rules for the AI |
+Clone it and open it in Claude Code, Codex, Cursor, Copilot or Gemini CLI. The agent files are set up, and in Claude Code these are commands: `/meet-emil`, `/interview-emil`, `/fit-check`, `/use-the-playbook`, `/find-the-thread`.
+
+```
+git clone https://github.com/EmilHermanssonOnGit/ask-emil
+```
 
 ## How it was made
 

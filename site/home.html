@@ -1,0 +1,16 @@
+<h1>Ask Emil</h1>
+<p>A CV you can ask questions, with the AI you already use.</p>
+<ol>
+<li>Copy this text:<br><code id="prompt">{{prompt}}</code> <button id="copy" type="button">Copy</button></li>
+<li>Paste it into Claude, ChatGPT or Gemini.</li>
+<li>Ask whatever you like.</li>
+</ol>
+<p>Or read for yourself:</p>
+{{index}}
+<p><a href="https://www.linkedin.com/in/emil-hermansson">LinkedIn</a> · <a href="https://github.com/EmilHermanssonOnGit/ask-emil">GitHub</a></p>
+<script>
+document.getElementById("copy").addEventListener("click", function () {
+  var button = this;
+  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(function () { button.textContent = "Copied"; });
+});
+</script>
