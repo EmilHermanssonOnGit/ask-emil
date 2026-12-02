@@ -6,11 +6,11 @@ Answers to questions that interviewers often ask, taken from Emil's record. Ask 
 
 ## Tell me about yourself
 
-Emil is a software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for 12 engineers there. At Klarna he works with full-stack and LLM systems. Next to that he is starting a game company where AI agents do the production.
+Emil is a senior software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for the 12 engineers in his team about a year in. At Klarna he is a senior software engineer on full-stack and LLM systems. Next to that he is co-founder and CEO of Cluring Studios, a small indie game studio where AI agents do the production.
 
 ## What did you do as a team lead?
 
-He led the daily agile work and kept coding. Through retrospectives and one-to-ones he found out what slowed people down, and led the meetings where the team decided what to do about it. He redesigned the meetings, set up ways to reach other teams, and kept the formats that worked. He also co-led recruitment and onboarded student engineers.
+He was the team's scrum master, owned the backlog for the team's whole system and kept coding. Through retrospectives and one-to-ones he found out what slowed people down, and led the meetings where the team decided what to do about it. He redesigned the meetings, set up ways to reach other teams, and kept the formats that worked. He also co-led recruitment and onboarded student engineers.
 
 ## What have you done on your own initiative?
 
@@ -30,7 +30,7 @@ Agents said things were fixed when they weren't, and one metric looked fine whil
 
 ## What did you build in Rust?
 
-Streaming, device management and APIs for network audio at Axis, much of it asynchronous, including load distribution between devices and real-time streaming over RTP. He learned Rust at the start of that job.
+Streaming, device management and APIs for network audio at Axis, much of it asynchronous, including load distribution between devices and real-time streaming over RTP. Rust was his main language there.
 
 ## Worth asking him in person
 

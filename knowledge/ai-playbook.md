@@ -2,7 +2,7 @@
 
 > Written with AI from Emil's own material. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson).
 
-This is how the agents that make Emil's game are set up. Most of it was added after something went wrong. The agents wrote the rules. Emil said what the rules had to achieve and had them corrected when they fell short.
+This is how the agents that make Emil's game are set up. Emil defined the three review levels, required the agents to question his ideas, and approved which decisions are his and which are theirs, and when an agent must stop. The agents wrote the rules down, and he had them corrected when they fell short. Most of it was added after something went wrong.
 
 ```mermaid
 flowchart LR
@@ -38,7 +38,7 @@ flowchart LR
 ## Limits
 
 12. **Block the dangerous actions in the settings,** and don't rely on instructions alone. Agents ask before anything is pushed or published.
-13. **Pick how thorough to be.** There are three levels: quick, one review, or repeated review with an independent critic.
+13. **Pick how thorough to be, and watch the cost.** There are three levels: quick, one review, or repeated review with an independent critic. Emil also ordered a cut in what the agents spend on tokens.
 14. **Log sources and licences** for everything that is third-party or made by AI.
 
 ## For your own team

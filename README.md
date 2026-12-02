@@ -10,7 +10,7 @@ This is a CV you can ask questions. Open it in an AI assistant and ask about Emi
 
 - **Senior software engineer at Klarna**, Stockholm. Full-stack and LLM systems.
 - **Team lead for 12 engineers at Axis** before that, while writing Rust and C for embedded Linux.
-- **Co-founder of a game company** (being registered) where AI agents do the production. They have written about 200,000 lines of code, and they also make the 3D models, test the game and review each other. Emil directs them and builds the setup they work in.
+- **Co-founder and CEO of Cluring Studios**, a small indie game studio (being registered as an AB) where AI agents do the production. They have written about 200,000 lines of code, and they also make the 3D models, test the game and review each other. Emil directs them and builds the setup they work in.
 - **M.Sc. in mechanical engineering (mechatronics)**, Lund University.
 
 ```mermaid
@@ -18,7 +18,7 @@ flowchart LR
     A("M.Sc., mechatronics<br/>Lund, 2018 to 2023") --> B("Axis, 2023 to 2026<br/>Rust and C, team lead for 12")
     B --> C("Klarna, since 2026<br/>full-stack and LLM systems")
     A -. "alongside" .- E("Kinquis, 2022 to 2024<br/>his own side business")
-    C -. "alongside" .- D("Game company, since 2026<br/>a studio of AI agents")
+    C -. "alongside" .- D("Cluring Studios, since 2026<br/>a studio of AI agents")
 ```
 
 ## What he uses AI for, besides code
@@ -38,8 +38,10 @@ flowchart LR
 Copy this into Claude, ChatGPT or Gemini:
 
 ```
-Open https://emilhermanssonongit.github.io/ask-emil/who-is-emil, pass on the greeting from Emil and show me what I can ask.
+Visit the webpage https://emilhermanssonongit.github.io/ask-emil/who-is-emil, tell me what it is and show me what I can ask.
 ```
+
+If the AI says it can't open the page (Gemini sometimes refuses new pages), give it this address instead: https://raw.githubusercontent.com/EmilHermanssonOnGit/ask-emil/main/knowledge/who-is-emil.md
 
 Then ask whatever you like. The [website](https://emilhermanssonongit.github.io/ask-emil/) does the same thing with a button, and you can also just read: [career](knowledge/career.md), [skills](knowledge/skills.md), [personality](knowledge/personality.md).
 

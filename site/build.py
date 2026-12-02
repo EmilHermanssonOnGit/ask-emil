@@ -4,7 +4,8 @@
     python site/build.py [output folder, default _site]
 
 knowledge/career.md -> /career (HTML) and /career.md (text). Also the home page, llms.txt, sitemap.xml and robots.txt.
-The address is in site/site.json; with a "domain" there, a CNAME file is written too. Python standard library only.
+The address is in site/site.json; with a "domain" there, a CNAME file is written too. "fallback" is a plain-text copy of
+who-is-emil for AIs that refuse the page, and "google_site_verification" the Search Console token. Python standard library only.
 """
 import html
 import json
@@ -16,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONF = json.loads((ROOT / "site" / "site.json").read_text(encoding="utf-8"))
 BASE = ("https://" + CONF["domain"]) if CONF.get("domain") else CONF["base"].rstrip("/")
-PROMPT = "Open %s/who-is-emil, pass on the greeting from Emil and show me what I can ask." % BASE
+PROMPT = "Visit the webpage %s/who-is-emil, tell me what it is and show me what I can ask." % BASE
 PAGE = """<!doctype html>
 <html lang="en">
 <head>
@@ -25,7 +26,7 @@ PAGE = """<!doctype html>
 <title>{title}</title>
 <meta name="description" content="{description}">
 <link rel="canonical" href="{url}">
-{alternate}<style>body{{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}}table{{border-collapse:collapse}}td,th{{border:1px solid #ccc;padding:.3rem .6rem;text-align:left;vertical-align:top}}blockquote{{margin:1rem 0;padding-left:1rem;border-left:3px solid #ccc}}</style>
+{verify}{alternate}<style>body{{max-width:46rem;margin:2rem auto;padding:0 1rem;font:1rem/1.6 system-ui,sans-serif;overflow-wrap:anywhere}}table{{border-collapse:collapse}}td,th{{border:1px solid #ccc;padding:.3rem .6rem;text-align:left;vertical-align:top}}blockquote{{margin:1rem 0;padding-left:1rem;border-left:3px solid #ccc}}</style>
 </head>
 <body>
 <main>
@@ -45,6 +46,7 @@ def inline(t):
     t = html.escape(t, quote=False)
     t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
     t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', t)
+    t = re.sub(r'(?<!href=")(?<!">)(https?://[^\s<"]*[^\s<".,;:!?)])', r'<a href="\1">\1</a>', t)  # bare addresses
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     return re.sub(r"(?<![\w*])\*([^*]+)\*(?![\w*])", r"<em>\1</em>", t)
 
@@ -93,7 +95,10 @@ def to_html(text):
 
 
 def page(url, title, description, body, alternate=""):
-    return PAGE.format(url=url, title=html.escape(title), description=html.escape(description), body=body, alternate=alternate)
+    token = CONF.get("google_site_verification")
+    verify = '<meta name="google-site-verification" content="%s">\n' % html.escape(token) if token else ""
+    return PAGE.format(url=url, title=html.escape(title), description=html.escape(description), body=body, alternate=alternate,
+                       verify=verify)
 
 
 def main(out):
@@ -114,7 +119,8 @@ def main(out):
             '<link rel="alternate" type="text/markdown" href="%s.md">\n' % url), encoding="utf-8", newline="\n")
         (out / (n + ".md")).write_text(text, encoding="utf-8", newline="\n")
     index = "<ul>%s</ul>" % "".join('<li><a href="%s/%s">%s</a></li>' % (BASE, n, html.escape(titles[n])) for n in names)
-    home = (ROOT / "site" / "home.html").read_text(encoding="utf-8").replace("{{prompt}}", html.escape(PROMPT)).replace("{{index}}", index)
+    home = (ROOT / "site" / "home.html").read_text(encoding="utf-8").replace("{{prompt}}", html.escape(PROMPT)).replace("{{index}}", index).replace(
+        "{{fallback}}", html.escape(CONF["fallback"]))
     (out / "index.html").write_text(page(BASE + "/", "Ask Emil", "A CV you can ask questions, with the AI you already use.", home),
                                     encoding="utf-8", newline="\n")
     (out / "404.html").write_text(page(BASE + "/", "Ask Emil", "Not found", '<p>Not here. Try <a href="%s/who-is-emil">Who is Emil?</a></p>' % BASE),
