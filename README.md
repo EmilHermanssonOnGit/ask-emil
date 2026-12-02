@@ -38,7 +38,7 @@ flowchart LR
 Copy this into Claude, ChatGPT or Gemini:
 
 ```
-Visit the webpage https://emilhermanssonongit.github.io/ask-emil/who-is-emil, tell me what it is and show me what I can ask.
+Visit the webpage https://emilhermanssonongit.github.io/ask-emil/who-is-emil, tell me in short about Emil and what this is 🎉
 ```
 
 If the AI says it can't open the page (Gemini sometimes refuses new pages), give it this address instead: https://raw.githubusercontent.com/EmilHermanssonOnGit/ask-emil/main/knowledge/who-is-emil.md

@@ -17,7 +17,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONF = json.loads((ROOT / "site" / "site.json").read_text(encoding="utf-8"))
 BASE = ("https://" + CONF["domain"]) if CONF.get("domain") else CONF["base"].rstrip("/")
-PROMPT = "Visit the webpage %s/who-is-emil, tell me what it is and show me what I can ask." % BASE
+PROMPT = "Visit the webpage %s/who-is-emil, tell me in short about Emil and what this is \U0001F389" % BASE
 PAGE = """<!doctype html>
 <html lang="en">
 <head>

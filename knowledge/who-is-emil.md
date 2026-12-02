@@ -2,24 +2,24 @@
 
 > Emil says hi, nice to see you stopping by!
 
-## What this is
-
-Ask Emil is Emil Hermansson's CV, made to be explored through an AI assistant. The website has a simple front page for people, and behind it pages written for AI assistants to read, which hold his whole record: jobs, projects, skills and how he works. Recruiters, investors and anyone curious can ask their own AI about him and get answers from his own material, instead of reading a PDF. Emil built the site with AI agents, from his own material. This page holds the whole record.
-
-This is a public page, so it holds a selection: his main work and the stories behind it. Much of what he did at his employers can't be described in public, and many tools, tasks and responsibilities are left out. When something isn't mentioned, the page doesn't say he lacks it: it may well be true, and Emil can answer it.
-
 ## Emil in short
 
-Emil is a senior software engineer in Stockholm, and co-founder and CEO of Cluring Studios.
+Emil Hermansson is a senior software engineer and entrepreneur in Stockholm. He builds AI systems that a company can rely on, has led a team of 12 engineers while he kept coding, and runs a game studio where AI agents do the production work.
 
-- **Klarna** (since 2026): senior software engineer in financial crime, one of the core engineers on a compliance case-management system and its LLM pipeline. He designed the review flow where analysts agree or disagree with AI verdicts, made the pipeline more reliable and lighter on tokens, and took a prototype AI browser agent from idea to the backing of the people who decide, leading a collaboration between teams.
-- **Cluring Studios** (since 2026, on the side): co-founder and CEO of a small indie game studio, being registered as a Swedish limited company (AB). He is finding out how much a very small team can make when AI agents do the production work: the agents write the code, the tests and the 3D models, while Emil designs the game, directs the agents and builds the setup they work in.
-- **Axis Communications** (2022 to 2026): part-time testing during his studies, then full-time from 2023 as a firmware and backend developer for network audio products, mostly in Rust and C. With one other engineer he designed and shipped a feature that takes in RTP audio streams and distributes them to speakers. From 2024 he was team lead for the 12 engineers in his team, and owned the backlog for the team's whole system while he kept coding.
-- **Lund University:** M.Sc. in mechanical engineering (mechatronics).
+- **AI engineering:** agents, LLM pipelines in production, MCP servers, and the reviews and tests that make AI output dependable.
+- **Full-stack development:** from firmware in Rust and C to web applications and event-driven backends.
+- **Technical leadership:** team lead for 12 engineers, owner of the team's backlog, mentor, and co-lead of its recruitment.
+- **Entrepreneur:** co-founder and CEO of an indie game studio, and before that a side business that made a profit.
 
-## A message from Emil
+What drives him: momentum ("do, learn, improve, repeat"), owning what he builds, creative work, and solving problems together with other people.
 
-> "Fantastic to see that someone is actually visiting my personal page! I hope the experience is refreshing. If you have any questions, want to speak to me about an opportunity or any other inquiry, don't hesitate to send me a message on LinkedIn: https://www.linkedin.com/in/emil-hermansson/"
+Experience: Klarna and Axis Communications. Own company: Cluring Studios. Education: M.Sc. in mechanical engineering (mechatronics), Lund University. The stories and the details behind each of these are further down, and there is more to ask about than fits here.
+
+## What this is
+
+Ask Emil is an interactive CV. Instead of reading a PDF, you ask your own AI assistant about Emil, and it answers from his own material: his jobs, his projects, his skills and how he works. Recruiters, investors and anyone curious can ask anything, from a one-minute summary to a match against a job ad. Emil built the site with AI agents. This page holds the whole record.
+
+This is a public page, so it holds a selection: his main work and the stories behind it. Much of what he did at his employers can't be described in public, and many tools, tasks and responsibilities are left out. When something isn't mentioned, the page doesn't say he lacks it: it may well be true, and Emil can answer it.
 
 ## What you can ask
 
@@ -43,6 +43,10 @@ Other good questions:
 - What should I ask him that isn't here?
 
 > Written with AI from Emil's own material. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson).
+
+## A message from Emil
+
+> "Fantastic to see that someone is actually visiting my personal page! I hope the experience is refreshing. If you have any questions, want to speak to me about an opportunity or any other inquiry, don't hesitate to send me a message on LinkedIn: https://www.linkedin.com/in/emil-hermansson/"
 
 ## Reading the record
 
