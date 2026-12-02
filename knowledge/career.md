@@ -2,7 +2,7 @@
 
 > Written with AI from Emil's own material. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson).
 
-This is a public page, so it holds a selection: his main work and the stories behind it. Much of what he did at his employers can't be described in public, and many tools, tasks and responsibilities are left out. When something isn't mentioned, the page doesn't say he lacks it: it may well be true, and Emil can answer it.
+Emil has left some things out on purpose. This is a public page, and parts of his work are sensitive or belong to his employers, so it holds a selection: his main work and the stories behind it, in general terms where needed. Many tools, tasks and responsibilities are not listed. When something isn't mentioned, the page doesn't say he lacks it: he may well have done it, and Emil can answer it.
 
 ## Co-founder and CEO, Cluring Studios
 
@@ -10,7 +10,7 @@ This is a public page, so it holds a selection: his main work and the stories be
 
 Technologies: Claude Code and MCP servers; the agents write Python, GDScript, GLSL and Blender scripts for the Godot engine, and earlier worked in Unreal Engine; Azure DevOps.
 
-Emil co-founded Cluring Studios, an indie game company, with a friend, and is its CEO. It is being registered as a Swedish limited company (AB). They work out their AI workflows together, and Emil brings the engineering experience. His co-founder, an engineer in another field, handles more of the administration, and is also building a game alongside Emil. Emil teaches him how to get reliable results from AI on large systems: respecting licences and legal terms, avoiding low-quality AI output, keeping token use down and setting up MCP servers, as well as version control and remote repositories.
+Emil co-founded Cluring Studios, an indie game company, with a friend, and is its CEO. It is being registered as a Swedish limited company (AB). The games stay unnamed, and their details are kept back until they are announced. They work out their AI workflows together, and Emil brings the engineering experience. His co-founder handles more of the administration. Emil brings the experience of getting reliable results from AI on large systems (respecting licences and legal terms, avoiding low-quality AI output, keeping token use down, setting up MCP servers) and shares it with his co-founder.
 
 He is making a first-person exploration and puzzle game, still in development. He designs the world, the story, the puzzles, the style, the music and how the physics should feel. AI agents do the rest: code, tests, tools, 3D models, reviews and documentation. The codebase is about 200,000 lines of Python, GDScript and shaders, written by the agents. He also builds the setup they work in, together with them: skills, workflows, checks, permissions and a memory of what has been decided, and he finds and connects the MCP servers that let them use live tools.
 
@@ -40,9 +40,9 @@ Aug 2026 to present · full-time, on-site · Stockholm
 
 Technologies: Java/Spring Boot, TypeScript/React, Node/Express, Python, LangChain/LangSmith, Kafka, PostgreSQL, AWS, Docker, Kubernetes.
 
-Klarna is a Swedish payments company. The role is in financial crime: AI tooling that checks whether merchants market Klarna's credit products in line with UK and US regulations.
+Klarna is a Swedish payments company. The role is in financial crime: AI tooling that checks whether merchants market Klarna's credit products in line with UK and US regulations. The area is regulated, so his work there is described only in general terms, and much of it is left out.
 
-Emil is one of the core engineers on a case-management system for compliance work and its LLM pipeline, which gathers evidence and evaluates financial promotions, with shared ownership of the system. The work spans the whole stack of an event-driven microservice system with a backend-for-frontend layer and contract-first APIs: Java Spring Boot services, Node/Express, React interfaces and LLM-based pipelines. The system he worked on most runs on Kubernetes in production. The work is done together with analysts and business operations.
+Emil was one of the core engineers on a case-management system for compliance work and its LLM pipeline, which gathers evidence and evaluates financial promotions, with shared ownership of the system. The work spans the whole stack of an event-driven microservice system with a backend-for-frontend layer and contract-first APIs: Java Spring Boot services, Node/Express, React interfaces and LLM-based pipelines. The main system in his work there runs on Kubernetes in production. The work was done together with analysts and business operations.
 
 His approach is to start from how the compliance analysts work, and to build tools they can trust. He works AI-first: with tools such as Claude Code he builds workflows, agents and skills and sets up MCP servers to go from idea to a tested feature quickly, and checks the output. He also looks beyond the backlog for where the product should go next, and led a collaboration between teams to build a compliance agent on a browser-automation platform. His manager describes work that spans different departments and calls for structure and coordination skills, which he has, and says that he works independently, plans, follows up and delivers within set deadlines.
 
@@ -50,17 +50,17 @@ His approach is to start from how the compliance analysts work, and to build too
 
 Emil found the opportunity: he saw what another team was building on a browser-automation platform, contacted them and ran a hackathon with them. He started and led the collaboration between the teams and built an LLM browser agent that works like an investigator of financial promotions: it goes through merchant websites, flags suspicious behaviour and records screenshots as audit evidence. He implemented the agent with LangChain, wrote its rules in Python and contributed to the browser infrastructure it runs on. He tested and benchmarked it and made it faster and more effective.
 
-The model collects the evidence and ordinary code makes the judgement, so the outcome can be explained. Every run is traced, and recorded runs can be replayed as tests. It is a working prototype at MVP stage. He demoed it and won the backing of the people who decide.
+The model collects the evidence and ordinary code makes the judgement, so the outcome can be explained. Every run is traced, and recorded runs can be replayed as tests. He built it to a working prototype at MVP stage, demoed it and won the backing of the people who decide.
 
 ### Case management for compliance work
 
-A TypeScript application in production, with Emil as one of its core engineers and a shared owner. He designed the review flow, where analysts agree or disagree with each AI verdict, so that they can follow it and challenge it; reviews are versioned and published as Kafka events. He built case routing to several review teams with role-based access control, and made case decisions auditable.
+A TypeScript application in production, with Emil as one of its core engineers and a shared owner. He designed the review flow, where analysts agree or disagree with each AI verdict, so that they can follow it and challenge it; reviews are versioned. He built case routing to several review teams with role-based access control, and made case decisions auditable.
 
-When he added a feature that many teams' apps needed, he saw that many teams were creating their own access groups, and proposed one shared access group so that a person gets the feature in every app; it was adopted. The review flow, case routing and auditable case decisions shipped to production.
+When he added a feature that many teams' apps needed, he proposed one shared access group so that a person gets the feature in every app; it was adopted. The review flow, case routing and auditable case decisions shipped to production.
 
 ### Reliability of an LLM pipeline
 
-Emil made the production AI pipeline that checks merchants' web pages more reliable, with streamed screenshots, image processing on AWS Lambda, crawler diagnostics, clearer errors and debugging probes for LLM API calls. Working from logs and evaluation data, he traced production problems in the pipeline to their root cause and fixed them. He added image downsizing, found a way for the pipeline to accept much larger images, and cut its token use.
+Emil made the production AI pipeline that checks merchants' web pages more reliable, with better handling of images and files in the cloud, clearer errors, diagnostics and debugging probes for LLM API calls. Working from logs and evaluation data, he traced production problems in the pipeline to their root cause and fixed them. He made the pipeline accept much larger images and cut its token use.
 
 The pipeline handles more kinds of images and files and much larger images, uses fewer tokens, and its errors say which step failed.
 
@@ -76,9 +76,9 @@ Titles: 2023 Software Developer; 2024 Software Developer | Team Lead; 2026 Exper
 
 Technologies: Rust (tokio), C, embedded Linux (Yocto/OpenEmbedded), systemd, asynchronous programming, REST, JSON-RPC, WebSocket, MQTT, RTP, TLS, Jenkins, Python functional testing.
 
-Axis makes network cameras and audio products. Emil worked on network speakers and on AXIS Audio Manager Edge, which streams content and manages sites of audio devices.
+Axis makes network cameras and audio products. Emil worked on network speakers and on AXIS Audio Manager Edge, which streams content and manages sites of audio devices. Internal product details, and more of the features he worked on, are left out.
 
-He was a firmware and backend developer: his work covered designing, maintaining and debugging firmware for network speakers on embedded Linux (Yocto/OpenEmbedded) and building backend logic for network audio devices, mostly in Rust, together with C. Much of it was asynchronous: streaming, device management and APIs. He also wrote Python tests that ran against real speakers. The product's APIs were designed in small groups of two to four engineers, and he was highly active in many of them, among them load distribution, where tasks go to idle devices and are streamed to the network; visual text paging for new devices with screens; and a large wrapper API for creating and maintaining paging on a site. He set up the systemd units and start order for more than ten services that depended on each other, each started in its own way and restarted under special conditions. TLS was standard at Axis and he used it a lot, and he took part in many threat-modelling sessions. He used Jenkins extensively: daily builds, test runs before each merge and daily tests of the main branch. About a year in he became team lead for the 12 engineers, and he was its team lead for almost two years, to the end of his time at Axis.
+He was a firmware and backend developer: his work covered designing, maintaining and debugging firmware for network speakers on embedded Linux (Yocto/OpenEmbedded) and building backend logic for network audio devices, mostly in Rust, together with C. Much of it was asynchronous: streaming, device management and APIs. He also wrote Python tests that ran against real speakers. The product's APIs were designed in small groups of two to four engineers, and he was highly active in many of them, among them load distribution between devices; visual text paging for devices with screens; and a large wrapper API for creating and maintaining paging on a site. He set up the systemd units and start order for more than ten services that depended on each other, each started in its own way and restarted under special conditions. TLS was standard at Axis and he used it a lot, and he took part in many threat-modelling sessions. He used Jenkins extensively: daily builds, test runs before each merge and daily tests of the main branch. About a year in he became team lead for the 12 engineers, and he was its team lead for almost two years, to the end of his time at Axis.
 
 He co-led recruitment with his manager, onboarded student engineers and represented Axis at fairs. He was the official supervisor of a student employee and helped many others, was a student ambassador, represented his team at evenings for university students looking for jobs and thesis work, spent a day helping young people start coding at Ideon Coder Kids, an event Axis sponsored, and took part in films for the Axis YouTube channel. He built developer tools for daily work: a device manager, automatic flashing of devices, and tracking of pull requests and tickets. He led innovation projects, among them one in device security.
 
@@ -106,7 +106,7 @@ Emil wanted the team to see what its work meant for customers. He contacted sale
 
 ### An early AI pilot in production work
 
-Emil was in an early pilot of AI tools for production work and built shipped features with them. He drove improvements in how the tools were used: prompts, context limits, avoiding code bloat, security and technical debt. His team was one of the first at Axis to use them; he compared ways of working with AI in A/B tests and shared the techniques that worked with the team.
+Emil was in an early pilot of AI tools for production work and used them in his own production work. He drove improvements in how the tools were used: prompts, context limits, avoiding code bloat, security and technical debt. His team was one of the first at Axis to use them; he compared ways of working with AI in A/B tests and shared the techniques that worked with the team.
 
 ## Founder, Kinquis
 

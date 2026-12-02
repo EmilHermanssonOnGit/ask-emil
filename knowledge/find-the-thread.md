@@ -8,4 +8,4 @@ A small game. Name any subject, and look for an honest connection from it to Emi
 - Show it as a line, and rate it: solid, a stretch, or shameless.
 - If there is no honest connection, the visitor wins.
 
-Example: beekeeping → bees need open land with flowers → Emil's haymaking business kept bogs open for biodiversity. Rating: a stretch.
+Example: beekeeping → bees need open land with flowers → Emil's side business mowed bogland the traditional way to keep it open for biodiversity. Rating: a stretch.

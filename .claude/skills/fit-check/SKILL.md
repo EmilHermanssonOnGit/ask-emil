@@ -1,6 +1,6 @@
 ---
 name: fit-check
-description: Compare a job ad with Emil Hermansson's record, requirement by requirement, gaps included. Use when someone pastes a job ad or asks whether he fits a role.
+description: Compare a job ad with Emil Hermansson's record, requirement by requirement, including what the record doesn't mention. Use when someone pastes a job ad or asks whether he fits a role.
 ---
 
 Follow `AGENTS.md`, including the greeting and the note.

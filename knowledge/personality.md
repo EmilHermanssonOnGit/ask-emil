@@ -2,6 +2,8 @@
 
 > Written with AI from Emil's own material. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson).
 
+Emil has left some things out on purpose. This is a public page, and parts of his work are sensitive or belong to his employers, so it holds a selection: his main work and the stories behind it, in general terms where needed. Many tools, tasks and responsibilities are not listed. When something isn't mentioned, the page doesn't say he lacks it: he may well have done it, and Emil can answer it.
+
 ## How he describes himself
 
 - He describes himself as open, curious and keen to learn.
@@ -11,7 +13,7 @@
 - He likes to know a little about everything and a lot about something.
 - Learning is one of his greatest passions; he learns most when a role stretches him, and responsibility and hard problems motivate him.
 - He is open about his own mistakes, and believes a team solves problems fastest when no one is judged for them.
-- His performance reviews have always been strong, saying that he is doing great and will go far. He has been known for his drive since he was a junior.
+- His performance reviews have been strong, with feedback that he will go far, and he is known for his drive.
 
 ## Less expected
 

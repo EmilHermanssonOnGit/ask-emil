@@ -4,7 +4,7 @@
 
 This is a CV you can ask questions. Open it in an AI assistant and ask about Emil's work, how he leads a team, or how his experience matches a job you have in mind.
 
-> **Good to know:** this was put together with AI, as carefully as possible. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson). He says hi, nice to see you stopping by!
+> **Good to know:** this was put together with AI, as carefully as possible. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson). It is public, so Emil has left some things out on purpose: if something isn't mentioned, it may still be true, and he can answer it. He says hi, nice to see you stopping by!
 
 ## In short
 
@@ -45,7 +45,7 @@ If the AI says it can't open the page (Gemini sometimes refuses new pages), give
 
 Then ask whatever you like. The [website](https://emilhermanssonongit.github.io/ask-emil/) does the same thing with a button, and you can also just read: [career](knowledge/career.md), [skills](knowledge/skills.md), [personality](knowledge/personality.md).
 
-> **Beekeeping** → bees need open land with flowers → Emil's haymaking business kept bogs open for biodiversity. *That's [find the thread](knowledge/find-the-thread.md): name any subject and see if there is a connection.*
+> **Beekeeping** → bees need open land with flowers → Emil's side business mowed bogland the traditional way to keep it open for biodiversity. *That's [find the thread](knowledge/find-the-thread.md): name any subject and see if there is a connection.*
 
 ## Pages
 

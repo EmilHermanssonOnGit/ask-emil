@@ -4,7 +4,7 @@
 
 Levels in brackets are Emil's own rating, from his CV of 2026, written before he joined Klarna. A skill without a level was not rated, which is not the same as a low level.
 
-This is a public page, so it holds a selection: his main work and the stories behind it. Much of what he did at his employers can't be described in public, and many tools, tasks and responsibilities are left out. When something isn't mentioned, the page doesn't say he lacks it: it may well be true, and Emil can answer it.
+Emil has left some things out on purpose. This is a public page, and parts of his work are sensitive or belong to his employers, so it holds a selection: his main work and the stories behind it, in general terms where needed. Many tools, tasks and responsibilities are not listed. When something isn't mentioned, the page doesn't say he lacks it: he may well have done it, and Emil can answer it.
 
 ## Languages and frameworks
 
@@ -27,7 +27,7 @@ This is a public page, so it holds a selection: his main work and the stories be
 - **Explainable AI**: The model gathers evidence and code makes the verdict; people review the output, and case decisions are auditable. (Klarna)
 - **Browser automation**: Puppeteer, and an AI browser agent. (Klarna)
 - **Image processing**: sharp and OpenCV. (Klarna)
-- **AI coding tools**: Claude Code and Cursor, in daily use since his time at Axis: an early pilot in production work at Axis, AI-first work at Klarna, agent-written code in the game company. (Cluring Studios, Klarna, Axis)
+- **AI coding tools**: In daily use since an early pilot of AI coding tools in production work at Axis; Claude Code and Cursor in AI-first work at Klarna; agent-written code in the game company. (Cluring Studios, Klarna, Axis)
 - **Multi-agent workflows**: Written as scripts, with separate agents for building and reviewing. (Cluring Studios)
 - **Skills, context and memory for agents**: Skills and rules that load when needed, and a memory of corrections; files of common complaints, problems and what worked, so the setup improves itself; AI skills used by a team. (Cluring Studios, Klarna)
 - **MCP**: Has set up many MCP servers that connect agents to live tools such as a game editor and Blender, and has automated how agents find and connect the servers a task needs; set up MCP servers in his AI-first work at Klarna. (Cluring Studios, Klarna)
@@ -35,17 +35,17 @@ This is a public page, so it holds a selection: his main work and the stories be
 - **Permissions and limits for agents**: Settings that block force-push and hard reset, a question before any push or publish, stop rules, a cut in token spend that he ordered, and the source and licence of everything AI-made. (Cluring Studios)
 - **AI for sound, music and 3D**: Audio classification, AI music and voice tools, scripted 3D models; Suno and ElevenLabs next to his own production in Logic; a live sound helper for playtesting. (Cluring Studios)
 - **AI for writing and story**: Tools that lay out a story, edit it and check that it holds together, beyond brainstorming. (Cluring Studios)
-- **Teaching others to use AI**: Teaches his co-founder reliable AI work on large systems: licences, output quality, token use, MCP servers and version control; shared AI techniques he had compared in A/B tests with his team at Axis. (Cluring Studios, Axis)
+- **Teaching others to use AI**: Shares with his co-founder how to get reliable AI work on large systems: licences, output quality, token use and MCP servers; shared AI techniques he had compared in A/B tests with his team at Axis. (Cluring Studios, Axis)
 - **Content pipelines (Godot, Blender, shaders)**: Directs the AI agents that build them. (Cluring Studios)
 
 ## Data and infrastructure
 
-- **Kafka / Avro**: Avro schemas and Schema Registry; reviews of AI verdicts published as events; Kafka in integration tests with Testcontainers. (Klarna)
+- **Kafka / Avro**: Avro schemas and Schema Registry; Kafka in integration tests with Testcontainers. (Klarna)
 - **PostgreSQL**: Flyway migrations, soft deletes and check constraints, Spring Data JPA, and integration tests against Postgres in Testcontainers. (Klarna)
-- **Databricks / Spark**: Extended Kafka-to-Databricks analytics: an Asset Bundle job, Spark from_avro, streaming tables. (Klarna)
-- **AWS (Lambda, S3, CloudWatch)**: Image processing on Lambda; integration tests against AWS emulated with LocalStack; extensive use of CloudWatch: set up logs and debugged from them. (Klarna)
+- **Databricks / Spark**: Extended analytics on Databricks: an Asset Bundle job, Spark from_avro, streaming tables. (Klarna)
+- **AWS (Lambda, S3, CloudWatch)**: Lambda functions; integration tests against AWS emulated with LocalStack; extensive use of CloudWatch: set up logs and debugged from them. (Klarna)
 - **Docker**: Docker Compose. (Klarna)
-- **Kubernetes / Helm**: Much work with Kubernetes: set up clusters and worked with them locally through k9s; the system he worked on most at Klarna runs on Kubernetes in production. (Klarna)
+- **Kubernetes / Helm**: Much work with Kubernetes: set up local clusters himself and worked with them through k9s; the main system in his Klarna work runs on Kubernetes in production. (Klarna)
 - **CI/CD**: Build pipelines with deployment checks, and a script that checks whether a change is live in production. (Klarna)
 - **Jenkins**: Used extensively at Axis: daily builds, test runs before each merge and daily tests of the main branch. (Axis)
 - **Azure DevOps**: Used for the game studio. (Cluring Studios)

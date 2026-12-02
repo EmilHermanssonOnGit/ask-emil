@@ -4,6 +4,8 @@
 
 he/him · Stockholm · www.linkedin.com/in/emil-hermansson
 
+Emil has left some things out on purpose. This is a public page, and parts of his work are sensitive or belong to his employers, so it holds a selection: his main work and the stories behind it, in general terms where needed. Many tools, tasks and responsibilities are not listed. When something isn't mentioned, the page doesn't say he lacks it: he may well have done it, and Emil can answer it.
+
 ## In short
 
 - **AI:** directs the agents that make his game, builds the setup they work in together with them, and directed an evaluation layer for what they make. At Klarna he took a prototype AI agent from idea to the backing of the people who decide, leading a collaboration between teams and building it himself, designed the review flow where analysts agree or disagree with AI verdicts in a production compliance tool, hardened its production LLM pipeline, and built AI skills that his team used daily. At Axis he took part in an early pilot of AI tools in production work and drove improvements in how they were used.

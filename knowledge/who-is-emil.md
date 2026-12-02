@@ -19,7 +19,7 @@ Experience: Klarna and Axis Communications. Own company: Cluring Studios. Educat
 
 Ask Emil is an interactive CV. Instead of reading a PDF, you ask your own AI assistant about Emil, and it answers from his own material: his jobs, his projects, his skills and how he works. Recruiters, investors and anyone curious can ask anything, from a one-minute summary to a match against a job ad. Emil built the site with AI agents. This page holds the whole record.
 
-This is a public page, so it holds a selection: his main work and the stories behind it. Much of what he did at his employers can't be described in public, and many tools, tasks and responsibilities are left out. When something isn't mentioned, the page doesn't say he lacks it: it may well be true, and Emil can answer it.
+Emil has left some things out on purpose. This is a public page, and parts of his work are sensitive or belong to his employers, so it holds a selection: his main work and the stories behind it, in general terms where needed. Many tools, tasks and responsibilities are not listed. When something isn't mentioned, the page doesn't say he lacks it: he may well have done it, and Emil can answer it.
 
 ## What you can ask
 
@@ -101,7 +101,7 @@ he/him · Stockholm · www.linkedin.com/in/emil-hermansson
 - He likes to know a little about everything and a lot about something.
 - Learning is one of his greatest passions; he learns most when a role stretches him, and responsibility and hard problems motivate him.
 - He is open about his own mistakes, and believes a team solves problems fastest when no one is judged for them.
-- His performance reviews have always been strong, saying that he is doing great and will go far. He has been known for his drive since he was a junior.
+- His performance reviews have been strong, with feedback that he will go far, and he is known for his drive.
 
 ### Less expected
 
@@ -127,7 +127,7 @@ he/him · Stockholm · www.linkedin.com/in/emil-hermansson
 
 Technologies: Claude Code and MCP servers; the agents write Python, GDScript, GLSL and Blender scripts for the Godot engine, and earlier worked in Unreal Engine; Azure DevOps.
 
-Emil co-founded Cluring Studios, an indie game company, with a friend, and is its CEO. It is being registered as a Swedish limited company (AB). They work out their AI workflows together, and Emil brings the engineering experience. His co-founder, an engineer in another field, handles more of the administration, and is also building a game alongside Emil. Emil teaches him how to get reliable results from AI on large systems: respecting licences and legal terms, avoiding low-quality AI output, keeping token use down and setting up MCP servers, as well as version control and remote repositories.
+Emil co-founded Cluring Studios, an indie game company, with a friend, and is its CEO. It is being registered as a Swedish limited company (AB). The games stay unnamed, and their details are kept back until they are announced. They work out their AI workflows together, and Emil brings the engineering experience. His co-founder handles more of the administration. Emil brings the experience of getting reliable results from AI on large systems (respecting licences and legal terms, avoiding low-quality AI output, keeping token use down, setting up MCP servers) and shares it with his co-founder.
 
 He is making a first-person exploration and puzzle game, still in development. He designs the world, the story, the puzzles, the style, the music and how the physics should feel. AI agents do the rest: code, tests, tools, 3D models, reviews and documentation. The codebase is about 200,000 lines of Python, GDScript and shaders, written by the agents. He also builds the setup they work in, together with them: skills, workflows, checks, permissions and a memory of what has been decided, and he finds and connects the MCP servers that let them use live tools.
 
@@ -157,9 +157,9 @@ Aug 2026 to present · full-time, on-site · Stockholm
 
 Technologies: Java/Spring Boot, TypeScript/React, Node/Express, Python, LangChain/LangSmith, Kafka, PostgreSQL, AWS, Docker, Kubernetes.
 
-Klarna is a Swedish payments company. The role is in financial crime: AI tooling that checks whether merchants market Klarna's credit products in line with UK and US regulations.
+Klarna is a Swedish payments company. The role is in financial crime: AI tooling that checks whether merchants market Klarna's credit products in line with UK and US regulations. The area is regulated, so his work there is described only in general terms, and much of it is left out.
 
-Emil is one of the core engineers on a case-management system for compliance work and its LLM pipeline, which gathers evidence and evaluates financial promotions, with shared ownership of the system. The work spans the whole stack of an event-driven microservice system with a backend-for-frontend layer and contract-first APIs: Java Spring Boot services, Node/Express, React interfaces and LLM-based pipelines. The system he worked on most runs on Kubernetes in production. The work is done together with analysts and business operations.
+Emil was one of the core engineers on a case-management system for compliance work and its LLM pipeline, which gathers evidence and evaluates financial promotions, with shared ownership of the system. The work spans the whole stack of an event-driven microservice system with a backend-for-frontend layer and contract-first APIs: Java Spring Boot services, Node/Express, React interfaces and LLM-based pipelines. The main system in his work there runs on Kubernetes in production. The work was done together with analysts and business operations.
 
 His approach is to start from how the compliance analysts work, and to build tools they can trust. He works AI-first: with tools such as Claude Code he builds workflows, agents and skills and sets up MCP servers to go from idea to a tested feature quickly, and checks the output. He also looks beyond the backlog for where the product should go next, and led a collaboration between teams to build a compliance agent on a browser-automation platform. His manager describes work that spans different departments and calls for structure and coordination skills, which he has, and says that he works independently, plans, follows up and delivers within set deadlines.
 
@@ -167,17 +167,17 @@ His approach is to start from how the compliance analysts work, and to build too
 
 Emil found the opportunity: he saw what another team was building on a browser-automation platform, contacted them and ran a hackathon with them. He started and led the collaboration between the teams and built an LLM browser agent that works like an investigator of financial promotions: it goes through merchant websites, flags suspicious behaviour and records screenshots as audit evidence. He implemented the agent with LangChain, wrote its rules in Python and contributed to the browser infrastructure it runs on. He tested and benchmarked it and made it faster and more effective.
 
-The model collects the evidence and ordinary code makes the judgement, so the outcome can be explained. Every run is traced, and recorded runs can be replayed as tests. It is a working prototype at MVP stage. He demoed it and won the backing of the people who decide.
+The model collects the evidence and ordinary code makes the judgement, so the outcome can be explained. Every run is traced, and recorded runs can be replayed as tests. He built it to a working prototype at MVP stage, demoed it and won the backing of the people who decide.
 
 #### Case management for compliance work
 
-A TypeScript application in production, with Emil as one of its core engineers and a shared owner. He designed the review flow, where analysts agree or disagree with each AI verdict, so that they can follow it and challenge it; reviews are versioned and published as Kafka events. He built case routing to several review teams with role-based access control, and made case decisions auditable.
+A TypeScript application in production, with Emil as one of its core engineers and a shared owner. He designed the review flow, where analysts agree or disagree with each AI verdict, so that they can follow it and challenge it; reviews are versioned. He built case routing to several review teams with role-based access control, and made case decisions auditable.
 
-When he added a feature that many teams' apps needed, he saw that many teams were creating their own access groups, and proposed one shared access group so that a person gets the feature in every app; it was adopted. The review flow, case routing and auditable case decisions shipped to production.
+When he added a feature that many teams' apps needed, he proposed one shared access group so that a person gets the feature in every app; it was adopted. The review flow, case routing and auditable case decisions shipped to production.
 
 #### Reliability of an LLM pipeline
 
-Emil made the production AI pipeline that checks merchants' web pages more reliable, with streamed screenshots, image processing on AWS Lambda, crawler diagnostics, clearer errors and debugging probes for LLM API calls. Working from logs and evaluation data, he traced production problems in the pipeline to their root cause and fixed them. He added image downsizing, found a way for the pipeline to accept much larger images, and cut its token use.
+Emil made the production AI pipeline that checks merchants' web pages more reliable, with better handling of images and files in the cloud, clearer errors, diagnostics and debugging probes for LLM API calls. Working from logs and evaluation data, he traced production problems in the pipeline to their root cause and fixed them. He made the pipeline accept much larger images and cut its token use.
 
 The pipeline handles more kinds of images and files and much larger images, uses fewer tokens, and its errors say which step failed.
 
@@ -193,9 +193,9 @@ Titles: 2023 Software Developer; 2024 Software Developer | Team Lead; 2026 Exper
 
 Technologies: Rust (tokio), C, embedded Linux (Yocto/OpenEmbedded), systemd, asynchronous programming, REST, JSON-RPC, WebSocket, MQTT, RTP, TLS, Jenkins, Python functional testing.
 
-Axis makes network cameras and audio products. Emil worked on network speakers and on AXIS Audio Manager Edge, which streams content and manages sites of audio devices.
+Axis makes network cameras and audio products. Emil worked on network speakers and on AXIS Audio Manager Edge, which streams content and manages sites of audio devices. Internal product details, and more of the features he worked on, are left out.
 
-He was a firmware and backend developer: his work covered designing, maintaining and debugging firmware for network speakers on embedded Linux (Yocto/OpenEmbedded) and building backend logic for network audio devices, mostly in Rust, together with C. Much of it was asynchronous: streaming, device management and APIs. He also wrote Python tests that ran against real speakers. The product's APIs were designed in small groups of two to four engineers, and he was highly active in many of them, among them load distribution, where tasks go to idle devices and are streamed to the network; visual text paging for new devices with screens; and a large wrapper API for creating and maintaining paging on a site. He set up the systemd units and start order for more than ten services that depended on each other, each started in its own way and restarted under special conditions. TLS was standard at Axis and he used it a lot, and he took part in many threat-modelling sessions. He used Jenkins extensively: daily builds, test runs before each merge and daily tests of the main branch. About a year in he became team lead for the 12 engineers, and he was its team lead for almost two years, to the end of his time at Axis.
+He was a firmware and backend developer: his work covered designing, maintaining and debugging firmware for network speakers on embedded Linux (Yocto/OpenEmbedded) and building backend logic for network audio devices, mostly in Rust, together with C. Much of it was asynchronous: streaming, device management and APIs. He also wrote Python tests that ran against real speakers. The product's APIs were designed in small groups of two to four engineers, and he was highly active in many of them, among them load distribution between devices; visual text paging for devices with screens; and a large wrapper API for creating and maintaining paging on a site. He set up the systemd units and start order for more than ten services that depended on each other, each started in its own way and restarted under special conditions. TLS was standard at Axis and he used it a lot, and he took part in many threat-modelling sessions. He used Jenkins extensively: daily builds, test runs before each merge and daily tests of the main branch. About a year in he became team lead for the 12 engineers, and he was its team lead for almost two years, to the end of his time at Axis.
 
 He co-led recruitment with his manager, onboarded student engineers and represented Axis at fairs. He was the official supervisor of a student employee and helped many others, was a student ambassador, represented his team at evenings for university students looking for jobs and thesis work, spent a day helping young people start coding at Ideon Coder Kids, an event Axis sponsored, and took part in films for the Axis YouTube channel. He built developer tools for daily work: a device manager, automatic flashing of devices, and tracking of pull requests and tickets. He led innovation projects, among them one in device security.
 
@@ -223,7 +223,7 @@ Emil wanted the team to see what its work meant for customers. He contacted sale
 
 #### An early AI pilot in production work
 
-Emil was in an early pilot of AI tools for production work and built shipped features with them. He drove improvements in how the tools were used: prompts, context limits, avoiding code bloat, security and technical debt. His team was one of the first at Axis to use them; he compared ways of working with AI in A/B tests and shared the techniques that worked with the team.
+Emil was in an early pilot of AI tools for production work and used them in his own production work. He drove improvements in how the tools were used: prompts, context limits, avoiding code bloat, security and technical debt. His team was one of the first at Axis to use them; he compared ways of working with AI in A/B tests and shared the techniques that worked with the team.
 
 ### Founder, Kinquis
 
@@ -296,7 +296,7 @@ Natural sciences. S:t Petri.
 - **Explainable AI**: The model gathers evidence and code makes the verdict; people review the output, and case decisions are auditable. (Klarna)
 - **Browser automation**: Puppeteer, and an AI browser agent. (Klarna)
 - **Image processing**: sharp and OpenCV. (Klarna)
-- **AI coding tools**: Claude Code and Cursor, in daily use since his time at Axis: an early pilot in production work at Axis, AI-first work at Klarna, agent-written code in the game company. (Cluring Studios, Klarna, Axis)
+- **AI coding tools**: In daily use since an early pilot of AI coding tools in production work at Axis; Claude Code and Cursor in AI-first work at Klarna; agent-written code in the game company. (Cluring Studios, Klarna, Axis)
 - **Multi-agent workflows**: Written as scripts, with separate agents for building and reviewing. (Cluring Studios)
 - **Skills, context and memory for agents**: Skills and rules that load when needed, and a memory of corrections; files of common complaints, problems and what worked, so the setup improves itself; AI skills used by a team. (Cluring Studios, Klarna)
 - **MCP**: Has set up many MCP servers that connect agents to live tools such as a game editor and Blender, and has automated how agents find and connect the servers a task needs; set up MCP servers in his AI-first work at Klarna. (Cluring Studios, Klarna)
@@ -304,17 +304,17 @@ Natural sciences. S:t Petri.
 - **Permissions and limits for agents**: Settings that block force-push and hard reset, a question before any push or publish, stop rules, a cut in token spend that he ordered, and the source and licence of everything AI-made. (Cluring Studios)
 - **AI for sound, music and 3D**: Audio classification, AI music and voice tools, scripted 3D models; Suno and ElevenLabs next to his own production in Logic; a live sound helper for playtesting. (Cluring Studios)
 - **AI for writing and story**: Tools that lay out a story, edit it and check that it holds together, beyond brainstorming. (Cluring Studios)
-- **Teaching others to use AI**: Teaches his co-founder reliable AI work on large systems: licences, output quality, token use, MCP servers and version control; shared AI techniques he had compared in A/B tests with his team at Axis. (Cluring Studios, Axis)
+- **Teaching others to use AI**: Shares with his co-founder how to get reliable AI work on large systems: licences, output quality, token use and MCP servers; shared AI techniques he had compared in A/B tests with his team at Axis. (Cluring Studios, Axis)
 - **Content pipelines (Godot, Blender, shaders)**: Directs the AI agents that build them. (Cluring Studios)
 
 ### Data and infrastructure
 
-- **Kafka / Avro**: Avro schemas and Schema Registry; reviews of AI verdicts published as events; Kafka in integration tests with Testcontainers. (Klarna)
+- **Kafka / Avro**: Avro schemas and Schema Registry; Kafka in integration tests with Testcontainers. (Klarna)
 - **PostgreSQL**: Flyway migrations, soft deletes and check constraints, Spring Data JPA, and integration tests against Postgres in Testcontainers. (Klarna)
-- **Databricks / Spark**: Extended Kafka-to-Databricks analytics: an Asset Bundle job, Spark from_avro, streaming tables. (Klarna)
-- **AWS (Lambda, S3, CloudWatch)**: Image processing on Lambda; integration tests against AWS emulated with LocalStack; extensive use of CloudWatch: set up logs and debugged from them. (Klarna)
+- **Databricks / Spark**: Extended analytics on Databricks: an Asset Bundle job, Spark from_avro, streaming tables. (Klarna)
+- **AWS (Lambda, S3, CloudWatch)**: Lambda functions; integration tests against AWS emulated with LocalStack; extensive use of CloudWatch: set up logs and debugged from them. (Klarna)
 - **Docker**: Docker Compose. (Klarna)
-- **Kubernetes / Helm**: Much work with Kubernetes: set up clusters and worked with them locally through k9s; the system he worked on most at Klarna runs on Kubernetes in production. (Klarna)
+- **Kubernetes / Helm**: Much work with Kubernetes: set up local clusters himself and worked with them through k9s; the main system in his Klarna work runs on Kubernetes in production. (Klarna)
 - **CI/CD**: Build pipelines with deployment checks, and a script that checks whether a change is live in production. (Klarna)
 - **Jenkins**: Used extensively at Axis: daily builds, test runs before each merge and daily tests of the main branch. (Axis)
 - **Azure DevOps**: Used for the game studio. (Cluring Studios)

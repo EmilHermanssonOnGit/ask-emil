@@ -2,11 +2,11 @@
 
 > Written with AI from Emil's own material. It is probably right, but AI makes mistakes, so check anything important with [Emil](https://www.linkedin.com/in/emil-hermansson).
 
-Answers to questions that interviewers often ask, taken from Emil's record. Ask your own as well: the rest of the record is on [who-is-emil](who-is-emil.md). The record is public, so it leaves things out; a question it can't answer is one for Emil.
+Answers to questions that interviewers often ask, taken from Emil's record. Ask your own as well: the rest of the record is on [who-is-emil](who-is-emil.md). The record is public, and Emil has left sensitive details out on purpose, so a question it can't answer is one for him.
 
 ## Tell me about yourself
 
-Emil is a senior software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for the 12 engineers in his team about a year in. At Klarna he is a senior software engineer on full-stack and LLM systems, one of the core engineers on a compliance case-management system and its LLM pipeline. Next to that he is co-founder and CEO of Cluring Studios, a small indie game studio where AI agents do the production.
+Emil is a senior software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for the 12 engineers in his team about a year in. At Klarna, as a senior software engineer on full-stack and LLM systems, he was one of the core engineers on a compliance case-management system and its LLM pipeline. Next to that he is co-founder and CEO of Cluring Studios, a small indie game studio where AI agents do the production.
 
 ## Why software, after a degree in mechanical engineering?
 
@@ -30,7 +30,7 @@ A race condition between asynchronous Rust and C services at Axis, hard to repro
 
 ## What have you done on your own initiative?
 
-At Klarna he saw what another team was building on a browser-automation platform, ran a hackathon with them, built an AI agent on it, benchmarked it, demoed it and won the backing of the people who decide. He also proposed one shared access group for a feature that many teams' apps needed, and it was adopted. At Axis he contacted sales engineers around the world and brought customer stories back to the team, and built developer tools for daily work. Outside work he has run a business and is starting another.
+At Klarna he saw what another team was building on a browser-automation platform, ran a hackathon with them, built an AI agent on it, benchmarked it, demoed it and won the backing of the people who decide. He also proposed one shared access group for a feature that many teams' apps needed, so that a person gets it in every app, and it was adopted. At Axis he contacted sales engineers around the world and brought customer stories back to the team, and built developer tools for daily work. Outside work he has run a business and is starting another.
 
 ## How do you handle a mistake?
 
@@ -38,7 +38,7 @@ When a change of his worked locally but caused errors in a test environment, he 
 
 ## How do you work with AI?
 
-He uses it for whole jobs. In his game, agents write the code, make 3D models, review each other and work in the game editor. He decides what to make, sets up how they work and judges the result. He teaches his co-founder the same way of working. At Klarna he built AI skills that his team used daily, and at Axis his team was one of the first to use AI tools.
+He uses it for whole jobs. In his game, agents write the code, make 3D models, review each other and work in the game editor. He decides what to make, sets up how they work and judges the result. He shares this way of working with his co-founder. At Klarna he built AI skills that his team used daily, and at Axis his team was one of the first to use AI tools.
 
 ## How do you make AI reliable?
 
