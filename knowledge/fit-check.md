@@ -7,8 +7,8 @@ Compare a job ad with Emil's record. Paste the ad into the chat and ask for a fi
 A useful fit check:
 
 - picks the four to eight requirements that decide the job;
-- shows for each one the closest evidence, where it comes from, and whether it is a direct match, related, or not in the record;
-- keeps in mind that the record is a selection of his work, so something that isn't in it is a question for Emil rather than a no;
+- shows for each one the closest evidence, where it comes from, and whether it is a direct match, related, or not mentioned;
+- keeps in mind that this is a public record and a selection of his work: something that isn't mentioned may still be true, so it is a question for Emil rather than a no;
 - counts what AI agents wrote in the game studio as directing AI, not as his own code;
 - counts years from the dates in the record, with full-time and part-time apart;
 - ends with the questions worth asking Emil.
