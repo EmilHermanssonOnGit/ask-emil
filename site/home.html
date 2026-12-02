@@ -1,17 +1,54 @@
-<h1>Ask Emil</h1>
-<p>A CV you can ask questions, with the AI you already use.</p>
-<ol>
-<li>Copy this text:<br><code id="prompt">{{prompt}}</code> <button id="copy" type="button">Copy</button></li>
-<li>Paste it into Claude, ChatGPT or Gemini.</li>
-<li>Ask whatever you like. The site is public, so Emil has left some things out: ask him about anything you don't find.</li>
-</ol>
-<p>If the AI says it can't open the page (Gemini sometimes refuses new pages), give it this address instead: <a href="{{fallback}}">{{fallback}}</a></p>
-<p>Or read for yourself:</p>
-{{index}}
-<p><a href="https://www.linkedin.com/in/emil-hermansson">LinkedIn</a> · <a href="https://github.com/EmilHermanssonOnGit/ask-emil">GitHub</a></p>
-<script>
-document.getElementById("copy").addEventListener("click", function () {
-  var button = this;
-  navigator.clipboard.writeText(document.getElementById("prompt").textContent).then(function () { button.textContent = "Copied"; });
-});
-</script>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Emil: a CV you can ask questions</title>
+<meta name="description" content="Emil Hermansson's CV, made to be explored through your own AI assistant. Copy the prompt, paste it into your AI and ask.">
+<link rel="canonical" href="{{base}}/">
+{{verify}}<link rel="preload" href="assets/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="page.css">
+<script>document.documentElement.style.setProperty('--k',document.documentElement.clientWidth/1600)</script>
+</head>
+<body data-assets="assets/">
+<main>
+<div class="heroFit"><section class="hero ">
+ <div class="top"><span>Ask Emil</span><a href="https://www.linkedin.com/in/emil-hermansson">LinkedIn</a></div>
+ <h1>A CV you can ask questions.</h1>
+ <p class="slab">{{prompt}}</p>
+ <button class="copy" data-copy="prompt">Copy the prompt</button>
+ <div class="after"><span class="pre">Then paste it into the AI you already use.</span>
+  <span class="go">Now paste it into your AI:<a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a></span>
+  <a href="#fallback">If your AI cannot open the page</a></div>
+ <button class="card" aria-label="Play the film: how it works, 28 seconds">
+  <span class="w"><i></i><b>Emil says hi, nice to see you stopping by!</b><u style="top:262px;width:400px"></u><u style="top:288px;width:320px"></u></span>
+  <span class="pl"><span class="disc"></span>How it works <span>0:28</span></span></button>
+</section></div><div class="paper"><section class="short">
+ <p class="lab">Emil in short</p>
+ <p class="sum">Emil Hermansson is a senior software engineer and entrepreneur in Stockholm. He builds AI systems that a company can rely on, has led a team of 12 engineers while he kept coding, and runs a game studio where AI agents do the production work.</p>
+ <div class="years"><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+ <div class="chart">
+  <div class="r"><div><h3>Klarna</h3><p>Senior software engineer</p></div><div class="lane"><div class="b now" style="left:91%;width:8.2%"></div><span class="t" style="right:10.5%">since 2026</span></div></div>
+  <div class="r"><div><h3>Cluring Studios</h3><p>Co-founder and CEO, on the side</p></div><div class="lane"><div class="b now side" style="left:90%;width:9.2%"></div><span class="t" style="right:11.5%">since 2026</span></div></div>
+  <div class="r"><div><h3>Axis Communications</h3><p>Firmware and backend, Rust and C</p></div><div class="lane"><div class="b pt" style="left:50%;width:10%"></div><span class="t" style="right:51.5%">part-time</span><div class="b" style="left:60%;width:31%"></div><div class="lead" style="left:70%;width:21%"></div><span class="leadt" style="left:72%">Team lead, 12 engineers</span></div></div>
+  <div class="r"><div><h3>Kinquis</h3><p>Founder, a side business</p></div><div class="lane"><div class="b side" style="left:50%;width:20%"></div></div></div>
+  <div class="r"><div><h3>Lund University</h3><p>M.Sc. mechanical engineering, mechatronics</p></div><div class="lane"><div class="b" style="left:10%;width:50%"></div></div></div>
+  <div class="r"><div><h3>Military training</h3><p>Group leader, Stridsvagn 122 tank</p></div><div class="lane"><div class="b" style="left:0;width:10%"></div></div></div>
+ </div>
+ <p class="lab" style="display:block">Skills, newest on top</p>
+ <div class="st">
+  <div style="background:var(--orange)"><b>LLM systems</b><span>agents, MCP, evaluation</span><i>Klarna, Cluring Studios</i></div>
+  <div style="background:var(--peach)"><b>Full-stack</b><span>Java, TypeScript, React, Kafka</span><i>Klarna</i></div>
+  <div style="background:var(--dark);color:var(--light)"><b>Firmware</b><span>Rust, C, embedded Linux</span><i>Axis</i></div>
+ </div></section>
+ <section class="close"><p class="lab" style="display:block">Ask your AI, for example</p>
+ <ul><li>Has he led a team?</li><li>What does he use AI for, besides code?</li><li>Does he fit this job?</li><li>What should I ask him that isn't here?</li></ul>
+ <button class="copy" data-copy="prompt">Copy the prompt</button><p class="go2">Now paste it into your AI:<a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a></p></section></div>
+<footer><div><b>Or read it yourself</b><br><a href="{{base}}/who-is-emil">Who is Emil</a><a href="{{base}}/profile">Profile</a><a href="{{base}}/career">Career</a><a href="{{base}}/skills">Skills</a><a href="{{base}}/personality">Personality</a><a href="{{base}}/ai-playbook">AI playbook</a><a href="{{base}}/fit-check">Fit check</a><a href="{{base}}/interview">Interview</a><a href="{{base}}/find-the-thread">Find the thread</a><br><a href="https://www.linkedin.com/in/emil-hermansson">Emil on LinkedIn</a>
+<p id="fallback"><b>If your AI cannot open the page</b>, give it this address instead. It holds the same record as plain text.<br><span class="fb">{{fallback}}</span> <button class="lk" data-copy="fallback">Copy the address</button></p>
+<p>This is put together with AI from Emil's own material. It is probably right, but AI can make mistakes, so check anything important with Emil.</p></div></footer>
+</main>
+<p class="sr" id="say" role="status" aria-live="polite"></p>
+<script src="page.js"></script>
+</body>
+</html>

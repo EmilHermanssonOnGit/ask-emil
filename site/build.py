@@ -3,7 +3,8 @@
 
     python site/build.py [output folder, default _site]
 
-knowledge/career.md -> /career (HTML) and /career.md (text). Also the home page, llms.txt, sitemap.xml and robots.txt.
+knowledge/career.md -> /career (HTML) and /career.md (text). Also the home page (site/home.html with page.css, page.js and
+assets/, copied as they are), llms.txt, sitemap.xml and robots.txt.
 The address is in site/site.json; with a "domain" there, a CNAME file is written too. "fallback" is a plain-text copy of
 who-is-emil for AIs that refuse the page, and "google_site_verification" the Search Console token. Python standard library only.
 """
@@ -118,11 +119,14 @@ def main(out):
             "Emil Hermansson, software engineer. " + titles[n], to_html(text) + "\n" + nav,
             '<link rel="alternate" type="text/markdown" href="%s.md">\n' % url), encoding="utf-8", newline="\n")
         (out / (n + ".md")).write_text(text, encoding="utf-8", newline="\n")
-    index = "<ul>%s</ul>" % "".join('<li><a href="%s/%s">%s</a></li>' % (BASE, n, html.escape(titles[n])) for n in names)
-    home = (ROOT / "site" / "home.html").read_text(encoding="utf-8").replace("{{prompt}}", html.escape(PROMPT)).replace("{{index}}", index).replace(
-        "{{fallback}}", html.escape(CONF["fallback"]))
-    (out / "index.html").write_text(page(BASE + "/", "Ask Emil", "A CV you can ask questions, with the AI you already use.", home),
-                                    encoding="utf-8", newline="\n")
+    token = CONF.get("google_site_verification")
+    home = (ROOT / "site" / "home.html").read_text(encoding="utf-8").replace("{{prompt}}", html.escape(PROMPT)).replace("{{base}}", BASE).replace(
+        "{{fallback}}", html.escape(CONF["fallback"])).replace(
+        "{{verify}}", '<meta name="google-site-verification" content="%s">\n' % html.escape(token) if token else "")
+    (out / "index.html").write_text(home, encoding="utf-8", newline="\n")  # a whole document of its own, with its own look
+    for f in ("page.css", "page.js"):
+        shutil.copyfile(ROOT / "site" / f, out / f)
+    shutil.copytree(ROOT / "site" / "assets", out / "assets")
     (out / "404.html").write_text(page(BASE + "/", "Ask Emil", "Not found", '<p>Not here. Try <a href="%s/who-is-emil">Who is Emil?</a></p>' % BASE),
                                   encoding="utf-8", newline="\n")
     (out / "llms.txt").write_text("# Emil Hermansson\n\n> A CV you can ask questions. The whole record is on one page: %s/who-is-emil\n\n## Pages\n\n%s\n" % (

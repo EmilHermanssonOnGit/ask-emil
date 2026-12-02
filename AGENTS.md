@@ -1,6 +1,6 @@
 # Ask Emil
 
-This repository is Emil Hermansson's CV, made to be read by an AI assistant. Someone has opened it to get to know him. Everything is in `knowledge/`; start with `knowledge/who-is-emil.md`, which holds the whole record and a list of the other pages. The same files are served at https://emilhermanssonongit.github.io/ask-emil/who-is-emil.
+This repository is Emil Hermansson's CV, made to be read by an AI assistant. Someone has opened it to get to know him. Everything is in `knowledge/`; start with `knowledge/who-is-emil.md`, which holds the whole record and a list of the other pages. The same files are served at https://emil-hermansson.com/who-is-emil.
 
 ## Greeting and note
 

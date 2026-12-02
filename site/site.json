@@ -1,6 +1,6 @@
 {
   "base": "https://emilhermanssonongit.github.io/ask-emil",
-  "domain": "",
+  "domain": "emil-hermansson.com",
   "fallback": "https://raw.githubusercontent.com/EmilHermanssonOnGit/ask-emil/main/knowledge/who-is-emil.md",
   "google_site_verification": ""
 }

@@ -38,12 +38,12 @@ flowchart LR
 Copy this into Claude, ChatGPT or Gemini:
 
 ```
-Visit the webpage https://emilhermanssonongit.github.io/ask-emil/who-is-emil, tell me in short about Emil and what this is 🎉
+Visit the webpage https://emil-hermansson.com/who-is-emil, tell me in short about Emil and what this is 🎉
 ```
 
 If the AI says it can't open the page (Gemini sometimes refuses new pages), give it this address instead: https://raw.githubusercontent.com/EmilHermanssonOnGit/ask-emil/main/knowledge/who-is-emil.md
 
-Then ask whatever you like. The [website](https://emilhermanssonongit.github.io/ask-emil/) does the same thing with a button, and you can also just read: [career](knowledge/career.md), [skills](knowledge/skills.md), [personality](knowledge/personality.md).
+Then ask whatever you like. The [website](https://emil-hermansson.com/) does the same thing with a button, and you can also just read: [career](knowledge/career.md), [skills](knowledge/skills.md), [personality](knowledge/personality.md).
 
 > **Beekeeping** → bees need open land with flowers → Emil's side business mowed bogland the traditional way to keep it open for biodiversity. *That's [find the thread](knowledge/find-the-thread.md): name any subject and see if there is a connection.*
 
@@ -53,15 +53,15 @@ Every file in `knowledge/` is also a page on the website.
 
 | File | Page | What is in it |
 |---|---|---|
-| [`who-is-emil.md`](knowledge/who-is-emil.md) | [/who-is-emil](https://emilhermanssonongit.github.io/ask-emil/who-is-emil) | Everything, with a list of what you can ask |
-| [`profile.md`](knowledge/profile.md) | [/profile](https://emilhermanssonongit.github.io/ask-emil/profile) | Summary, what he wants, common questions |
-| [`career.md`](knowledge/career.md) | [/career](https://emilhermanssonongit.github.io/ask-emil/career) | Jobs, projects and education |
-| [`skills.md`](knowledge/skills.md) | [/skills](https://emilhermanssonongit.github.io/ask-emil/skills) | Skills and where he used them |
-| [`personality.md`](knowledge/personality.md) | [/personality](https://emilhermanssonongit.github.io/ask-emil/personality) | What he is like |
-| [`ai-playbook.md`](knowledge/ai-playbook.md) | [/ai-playbook](https://emilhermanssonongit.github.io/ask-emil/ai-playbook) | How he works with AI |
-| [`fit-check.md`](knowledge/fit-check.md) | [/fit-check](https://emilhermanssonongit.github.io/ask-emil/fit-check) | Match him with a job ad |
-| [`interview.md`](knowledge/interview.md) | [/interview](https://emilhermanssonongit.github.io/ask-emil/interview) | Interview questions and answers |
-| [`find-the-thread.md`](knowledge/find-the-thread.md) | [/find-the-thread](https://emilhermanssonongit.github.io/ask-emil/find-the-thread) | A game |
+| [`who-is-emil.md`](knowledge/who-is-emil.md) | [/who-is-emil](https://emil-hermansson.com/who-is-emil) | Everything, with a list of what you can ask |
+| [`profile.md`](knowledge/profile.md) | [/profile](https://emil-hermansson.com/profile) | Summary, what he wants, common questions |
+| [`career.md`](knowledge/career.md) | [/career](https://emil-hermansson.com/career) | Jobs, projects and education |
+| [`skills.md`](knowledge/skills.md) | [/skills](https://emil-hermansson.com/skills) | Skills and where he used them |
+| [`personality.md`](knowledge/personality.md) | [/personality](https://emil-hermansson.com/personality) | What he is like |
+| [`ai-playbook.md`](knowledge/ai-playbook.md) | [/ai-playbook](https://emil-hermansson.com/ai-playbook) | How he works with AI |
+| [`fit-check.md`](knowledge/fit-check.md) | [/fit-check](https://emil-hermansson.com/fit-check) | Match him with a job ad |
+| [`interview.md`](knowledge/interview.md) | [/interview](https://emil-hermansson.com/interview) | Interview questions and answers |
+| [`find-the-thread.md`](knowledge/find-the-thread.md) | [/find-the-thread](https://emil-hermansson.com/find-the-thread) | A game |
 
 ## For engineers
 
