@@ -131,44 +131,86 @@ footer{background:#121927}
 .film{background:url(assets/sky.jpg) center/cover!important;box-shadow:0 0 0 1px rgba(255,255,255,.4),0 50px 100px -30px rgba(10,14,24,.9)!important}
 .s{background:var(--w)!important;color:var(--ev)!important}
 
-/* The page around the film. kit.css and skin.css hold the look; this file holds what only the live page needs. */
+/* The first screen: two numbered steps, one large button, a help link, and a picture frame with the demo.
+   Drawn on the 1600x1000 stage (the film shows this same screen); the phone layout is at the bottom. */
+.hero h1{top:138px}
+.intro{position:absolute;left:100px;top:340px;width:780px;font-size:27px;line-height:1.3}
+.steps{position:absolute;left:100px;top:432px;width:760px;list-style:none;padding:30px 34px 32px;color:var(--w);
+ background:var(--glass);backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.3);box-shadow:0 40px 80px -30px rgba(15,20,32,.7)}
+.step{display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:center}
+.step+.step{margin-top:26px;padding-top:26px;border-top:1px solid rgba(255,255,255,.24)}
+.num{width:64px;height:64px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--w);display:grid;place-items:center;font-size:30px;font-weight:600}
+.cta{height:96px;width:100%;background:var(--w);color:var(--ev);font-size:38px;font-weight:600;letter-spacing:-.01em;position:relative;overflow:hidden;cursor:pointer;
+ box-shadow:0 14px 30px -12px rgba(10,14,24,.6);transition:transform .12s}
+.cta:active{transform:scale(.985)}
+.step p{font-size:29px;font-weight:500;letter-spacing:-.005em}
+.step .note{font-size:19px;font-weight:400;margin-top:10px;opacity:.92}.note .post{display:none;font-weight:600}
+.done .note .pre{display:none}.done .note .post{display:inline}
+.ais{display:flex;gap:12px;margin-top:14px;align-items:center;flex-wrap:wrap}.ais span{font-size:19px;opacity:.9;margin-left:6px}
+.ais a{font-size:20px;font-weight:600;text-decoration:none;padding:9px 16px;white-space:nowrap;box-shadow:inset 0 0 0 1.5px rgba(243,238,240,.75)}
+.ais a:hover{background:rgba(243,238,240,.16)}
+.done .cta{background:transparent;color:var(--w);box-shadow:inset 0 0 0 2px var(--w)}
+.done .step2 .num{background:var(--w);color:var(--ev)}
+.done .ais a{background:var(--w);color:var(--ev);box-shadow:none}
+.help{position:absolute;left:100px;top:796px;font-size:20px;opacity:.9}
+.helpbox{position:absolute;left:100px;top:832px;width:760px;font-size:19px;line-height:1.4;padding:14px 20px 16px;background:rgba(25,34,49,.82);border:1px solid rgba(255,255,255,.25)}
+.helpbox .fb{margin:6px 0 10px;font-size:16px}
+.mini{font:600 18px "Familjen Grotesk",sans-serif;color:var(--ev);background:var(--w);border:0;padding:8px 18px;cursor:pointer}
+.demo{position:absolute;left:920px;top:330px;width:580px;height:362px;margin:0;overflow:hidden;border:1px solid rgba(255,255,255,.3);box-shadow:0 40px 80px -30px rgba(15,20,32,.7);background:url(assets/sky.jpg) 60% 30%/260%}
+.demo .ph{position:absolute;left:44px;top:40px;right:-60px;bottom:-40px;background:var(--glass);border:1px solid rgba(255,255,255,.3)}
+.demo .ph i{position:absolute;left:28px;top:28px;width:150px;height:12px;background:var(--w);opacity:.45}
+.demo .ph b{position:absolute;left:28px;top:64px;background:var(--sun);color:#fff;font-size:40px;line-height:1.05;font-weight:600;letter-spacing:-.02em;padding:14px 18px 18px;width:340px}
+.demo .ph u{position:absolute;left:28px;height:10px;background:var(--w);opacity:.45}
+.demo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.democap{position:absolute;left:920px;top:292px;width:580px;display:flex;justify-content:space-between;align-items:baseline;font-size:19px;opacity:.9}
+.democap .lk{font-size:19px}
+
+@media (max-width:900px){
+ .hero{display:flex;flex-direction:column}.democap{order:2}.demo{order:3}.help{order:4;align-self:flex-start}.helpbox{order:5}
+ .hero h1,.intro,.steps,.help,.helpbox,.democap{position:static;width:auto}
+ .demo{position:relative;left:0;top:0;width:auto}
+ .intro{font-size:20px;margin-bottom:22px}
+ .steps{padding:18px 18px 20px}
+ .step{grid-template-columns:44px 1fr;gap:14px}.num{width:44px;height:44px;font-size:21px}
+ .cta{height:72px;font-size:25px}
+ .step p{font-size:20px}.step .note{font-size:15.5px}.ais span{font-size:16px;margin-left:0}.ais{flex-wrap:wrap;gap:8px}.ais a{font-size:17px;padding:8px 16px}
+ .help{display:block;margin:22px 0 0;font-size:17px;text-align:left}
+ .helpbox{margin-top:12px;font-size:16px}.helpbox .fb{font-size:14.5px}
+ .demo{height:auto;aspect-ratio:16/10;margin-top:0}
+ .demo .ph{left:20px;top:20px}.demo .ph b{font-size:24px;width:210px;top:44px;left:18px;padding:10px 12px 12px}.demo .ph u{display:none}
+ .democap{margin:34px 0 10px;font-size:16px}.democap .lk{font-size:16px}
+}
+
+.lk{font:inherit;color:inherit;background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:0}
+
+/* the how-it-works section near the bottom */
+.how{padding:0 100px 130px;max-width:1600px;margin:auto}
+.how h2{font-size:46px;line-height:1.14;font-weight:500;letter-spacing:-.02em;margin-bottom:18px}
+.howp{font-size:22px;line-height:1.45;max-width:900px;opacity:.9;margin-bottom:40px}
+.howv{max-width:1100px}
+.howv video{width:100%;display:block;aspect-ratio:16/10;background:#121318;border:1px solid rgba(255,255,255,.2)}
+@media (max-width:900px){.how{padding:0 20px 72px}.how h2{font-size:27px}.howp{font-size:17px;margin-bottom:24px}}
+
+/* What only the live page needs (kit.css, skin.css and hero.css hold the look). */
 html{background:#192231}
 :focus-visible{outline:3px solid #F3EEF0;outline-offset:3px}
-.copy:focus-visible{outline-color:#C98496}
+.cta:focus-visible,.copy:focus-visible,.mini:focus-visible{outline-color:#C98496}
 @media (min-width:901px){
  .heroFit{position:relative;height:calc(var(--k,1)*1000px);overflow:hidden}
  .heroFit .hero{transform:scale(var(--k,1));transform-origin:0 0}
 }
-.copy,.card{cursor:pointer}
-.copy{transition:transform .12s}.copy:active{transform:scale(.985)}
-.card{transition:transform .25s cubic-bezier(.2,.8,.2,1)}.card:hover{transform:translateY(-4px)}
+.copy{cursor:pointer;transition:transform .12s}.copy:active{transform:scale(.985)}
 .done .copy{background:transparent;color:var(--w);box-shadow:inset 0 0 0 2px var(--w)}
 .close .go2{font-size:21px;margin-top:22px;display:none}.done .go2{display:block}
 .go2 a{font-weight:600;margin-left:22px}
-.done .after .pre{display:none}.done .after .go{display:block}
 .lk{font:inherit;color:inherit;background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:0}
-.fb{overflow-wrap:anywhere;opacity:.85}
-#fallback{scroll-margin-top:40vh}#fallback:target{outline:1px solid rgba(243,238,240,.4);outline-offset:12px}
+.fb{overflow-wrap:anywhere;opacity:.9}
+#manual{display:block;width:100%;max-width:760px;height:96px;margin-top:16px;font:17px/1.4 "Familjen Grotesk",sans-serif;padding:12px;color:#192231;background:#F3EEF0;border:0}
+.hero #manual{position:absolute;left:100px;top:832px;width:760px;z-index:2}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-
-/* the film: lives inside the first screen, grows out of the card and covers it exactly */
-#player{position:absolute;left:0;top:0;width:1600px;height:1000px;z-index:20;background:#192231;transform-origin:0 0;
- transform:translate(1010px,200px) scale(.30625);opacity:0;visibility:hidden;
- transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .25s ease,visibility 0s .7s}
-#player.in{transform:none;opacity:1;visibility:visible;transition:transform .7s cubic-bezier(.16,1,.3,1),opacity .2s ease}
-#player video{width:100%;height:100%;display:block;object-fit:cover}
-#pctl{position:absolute;right:28px;bottom:28px;display:flex;gap:10px;opacity:0;transition:opacity .25s}
-#player.ui #pctl,#pctl:focus-within{opacity:1}
-#pctl button{font:600 20px "Familjen Grotesk",sans-serif;color:#F3EEF0;background:rgba(25,34,49,.82);border:1px solid rgba(243,238,240,.35);padding:10px 20px;cursor:pointer}
-@media (prefers-reduced-motion:reduce){#player,#player.in,.card,.copy{transition:none}}
-
+@media (prefers-reduced-motion:reduce){.cta,.copy{transition:none}}
 @media (max-width:900px){
- .card{position:relative;left:0;top:0;height:230px}
- .card .w{width:58%;height:260px}.card .w b{font-size:22px;width:auto;right:14px;left:14px}
- .card .pl{right:18px;bottom:18px}
- #player{position:static;width:100%;height:auto;aspect-ratio:16/10;transform:none;opacity:1;visibility:visible;display:none;transition:none}
- #player.in{display:block}#pctl{display:none}
- .playing .card{display:none}
+ .hero #manual{position:static;width:100%}
  .close .go2{font-size:18px}.go2 a{display:inline-block;margin:0 18px 0 0}
  footer p{margin-top:18px}
 }
