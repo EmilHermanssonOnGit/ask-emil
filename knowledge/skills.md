@@ -24,7 +24,7 @@ Emil has left some things out on purpose. This is a public page, and parts of hi
 - **LLM APIs**: AI built into production systems through LLM APIs at Klarna, and custom internal helper tools, such as command-line helpers, built on LLM APIs. (Klarna)
 - **LLM tracing and evaluation (LangSmith)**: Tracing, recorded runs replayed as tests, benchmarks. (Klarna)
 - **Prompts and tools for agents**: Prompt engineering and tool design for a LangChain agent at Klarna; skills and MCP-connected tools for the game's agents; steps that rewrite a prompt to find its intent. (Klarna, Cluring Studios)
-- **Explainable AI**: The model gathers evidence and code makes the verdict; people review the output, and case decisions are auditable. (Klarna)
+- **Explainable AI**: The model decides where to look and gathers evidence; the compliance checks run as code; people review the output, and case decisions are auditable. (Klarna)
 - **Browser automation**: Puppeteer, and an AI browser agent. (Klarna)
 - **Image processing**: sharp and OpenCV. (Klarna)
 - **AI coding tools**: In daily use since an early pilot of AI coding tools in production work at Axis; Claude Code and Cursor in AI-first work at Klarna; agent-written code in the game company. (Cluring Studios, Klarna, Axis)
@@ -92,4 +92,4 @@ Emil has left some things out on purpose. This is a public page, and parts of hi
 ## Spoken languages
 
 - Swedish: native
-- English: very good, spoken and written; Cambridge Certificate in Advanced English (CAE) at level C1
+- English: proficient, spoken and written; Cambridge Certificate in Advanced English (CAE) at level C1; very good in his earlier CVs

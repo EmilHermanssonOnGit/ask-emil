@@ -13,7 +13,7 @@ Emil has left some things out on purpose. This is a public page, and parts of hi
 - He likes to know a little about everything and a lot about something.
 - Learning is one of his greatest passions; he learns most when a role stretches him, and responsibility and hard problems motivate him.
 - He is open about his own mistakes, and believes a team solves problems fastest when no one is judged for them.
-- His performance reviews have been strong, with feedback that he will go far, and he is known for his drive.
+- His performance reviews have been strong, and he is known for his drive. He is happy to tell more about them in person.
 
 ## Less expected
 

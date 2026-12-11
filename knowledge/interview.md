@@ -6,7 +6,7 @@ Answers to questions that interviewers often ask, taken from Emil's record. Ask 
 
 ## Tell me about yourself
 
-Emil is a senior software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for the 12 engineers in his team about a year in. At Klarna, as a senior software engineer on full-stack and LLM systems, he was one of the core engineers on a compliance case-management system and its LLM pipeline. Next to that he is co-founder and CEO of Cluring Studios, a small indie game studio where AI agents do the production.
+Emil is a senior software engineer with a degree in mechatronics. He started with Rust and C for network audio at Axis and became team lead for the 12 engineers in his team about a year in. At Klarna, as a senior software engineer on full-stack and LLM systems, core engineer, with shared ownership, on a compliance case-management system and its LLM pipeline. Next to that he is co-founder and CEO of Cluring Studios, a small indie game studio where AI agents do the production.
 
 ## Why software, after a degree in mechanical engineering?
 
@@ -30,7 +30,7 @@ A race condition between asynchronous Rust and C services at Axis, hard to repro
 
 ## What have you done on your own initiative?
 
-At Klarna he saw what another team was building on a browser-automation platform, ran a hackathon with them, built an AI agent on it, benchmarked it, demoed it and won the backing of the people who decide. He also proposed one shared access group for a feature that many teams' apps needed, so that a person gets it in every app, and it was adopted. At Axis he contacted sales engineers around the world and brought customer stories back to the team, and built developer tools for daily work. Outside work he has run a business and is starting another.
+At Klarna he saw what another team was building on a browser-automation platform, ran a hackathon with them, led the collaboration, coded an AI agent on it, created benchmarks for it, demoed it and won the backing of the people who decide. He also proposed one shared access group for a feature that many teams' apps needed, so that a person gets it in every app, and it was adopted. At Axis he contacted sales engineers around the world and brought customer stories back to the team, and built developer tools for daily work. Outside work he has run a business and is starting another.
 
 ## How do you handle a mistake?
 
@@ -42,7 +42,7 @@ He uses it for whole jobs. In his game, agents write the code, make 3D models, r
 
 ## How do you make AI reliable?
 
-At Klarna the model collected the evidence and ordinary code made the judgement, with every run traced. In the game, repeated complaints become written rules and scripts, another agent reviews the bigger tasks, and the agents learn what they can't see, so that a person checks the rest. Language models judge sound poorly, so he had a tool built where the agent judges a sound from its spectrogram, and a sound helper where he flags bad sounds during a ten-minute playthrough and the agents find replacements.
+At Klarna, in his AI browser agent, the model decides where to look and which paths to follow, and the compliance checks run as ordinary code, so the important judgements don't rest on the AI; every run is traced. In the game, repeated complaints become written rules and scripts, another agent reviews the bigger tasks, and the agents learn what they can't see, so that a person checks the rest. Language models judge sound poorly, so he had a tool built where the agent judges a sound from its spectrogram, and a sound helper where he flags bad sounds during a ten-minute playthrough and the agents find replacements.
 
 ## What went wrong, and what did you do?
 

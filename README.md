@@ -31,7 +31,7 @@ flowchart LR
 | **Operator** | Works in the game editor, the running game and Blender through MCP servers (connections that let an AI use other programs). |
 | **Film crew** | Puts together trailers and development videos by script. |
 | **Archivist** | Remembers decisions and corrections, and logs the source and licence of everything third-party or made by AI. |
-| **Evidence collector** | At Klarna, in a prototype: the model collects evidence and ordinary code makes the judgement. |
+| **Evidence collector** | At Klarna, in a prototype: the model decides where to look on a website, and the compliance checks run as code. |
 
 ## How to use it
 
