@@ -35,7 +35,9 @@ button{font-family:inherit;border:0;cursor:pointer}
 .short{padding:110px 100px 120px;max-width:1600px;margin:auto}
 .lab{font-size:17px;font-weight:600;margin-bottom:26px}
 .sum{font-size:46px;line-height:1.14;font-weight:500;letter-spacing:-.02em;max-width:1240px;margin-bottom:110px}
-.years{display:grid;grid-template-columns:repeat(10,1fr);font-size:15px;opacity:.7;margin-left:330px;padding-bottom:10px}
+.years{position:relative;height:28px;font-size:15px;opacity:.7;margin-left:330px}
+.years span{position:absolute;top:0;transform:translateX(-50%)}.years .now{transform:none;right:0;opacity:.75}
+.b.now{-webkit-mask:linear-gradient(90deg,#000 35%,transparent);mask:linear-gradient(90deg,#000 35%,transparent)}
 .chart{border-top:1.5px solid var(--dark);margin-bottom:120px}
 .r{display:grid;grid-template-columns:330px 1fr;min-height:74px;align-items:center;border-bottom:1px solid var(--rule)}
 .r h3{font-size:22px;font-weight:600;line-height:1.15}
@@ -131,54 +133,53 @@ footer{background:#121927}
 .film{background:url(assets/sky.jpg) center/cover!important;box-shadow:0 0 0 1px rgba(255,255,255,.4),0 50px 100px -30px rgba(10,14,24,.9)!important}
 .s{background:var(--w)!important;color:var(--ev)!important}
 
-/* The first screen: two numbered steps, one large button, a help link, and a picture frame with the demo.
-   Drawn on the 1600x1000 stage (the film shows this same screen); the phone layout is at the bottom. */
-.hero h1{top:138px}
-.intro{position:absolute;left:100px;top:340px;width:780px;font-size:27px;line-height:1.3}
-.steps{position:absolute;left:100px;top:432px;width:760px;list-style:none;padding:30px 34px 32px;color:var(--w);
- background:var(--glass);backdrop-filter:blur(22px);border:1px solid rgba(255,255,255,.3);box-shadow:0 40px 80px -30px rgba(15,20,32,.7)}
-.step{display:grid;grid-template-columns:64px 1fr;gap:24px;align-items:center}
-.step+.step{margin-top:26px;padding-top:26px;border-top:1px solid rgba(255,255,255,.24)}
-.num{width:64px;height:64px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--w);display:grid;place-items:center;font-size:30px;font-weight:600}
-.cta{height:96px;width:100%;background:var(--w);color:var(--ev);font-size:38px;font-weight:600;letter-spacing:-.01em;position:relative;overflow:hidden;cursor:pointer;
- box-shadow:0 14px 30px -12px rgba(10,14,24,.6);transition:transform .12s}
-.cta:active{transform:scale(.985)}
-.step p{font-size:29px;font-weight:500;letter-spacing:-.005em}
-.step .note{font-size:19px;font-weight:400;margin-top:10px;opacity:.92}.note .post{display:none;font-weight:600}
-.done .note .pre{display:none}.done .note .post{display:inline}
-.ais{display:flex;gap:12px;margin-top:14px;align-items:center;flex-wrap:wrap}.ais span{font-size:19px;opacity:.9;margin-left:6px}
-.ais a{font-size:20px;font-weight:600;text-decoration:none;padding:9px 16px;white-space:nowrap;box-shadow:inset 0 0 0 1.5px rgba(243,238,240,.75)}
-.ais a:hover{background:rgba(243,238,240,.16)}
-.done .cta{background:transparent;color:var(--w);box-shadow:inset 0 0 0 2px var(--w)}
-.done .step2 .num{background:var(--w);color:var(--ev)}
-.done .ais a{background:var(--w);color:var(--ev);box-shadow:none}
-.help{position:absolute;left:100px;top:796px;font-size:20px;opacity:.9}
-.helpbox{position:absolute;left:100px;top:832px;width:760px;font-size:19px;line-height:1.4;padding:14px 20px 16px;background:rgba(25,34,49,.82);border:1px solid rgba(255,255,255,.25)}
+/* The first screen: a title, one Copy button, the AI buttons and a link to the film, centred on the 1600x1000 stage
+   (the film shows this same screen). A soft dark glow behind the column keeps the text readable on the sky. Phone layout at the bottom. */
+.hero .col{position:absolute;left:0;right:0;top:168px;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hero .col::before{content:"";position:absolute;left:50%;top:-80px;width:1400px;height:900px;transform:translateX(-50%);z-index:-1;pointer-events:none;
+ background:radial-gradient(closest-side,rgba(25,34,49,.62),rgba(25,34,49,.38) 55%,rgba(25,34,49,0))}
+.hero .col h1{position:static;width:1100px;font-size:108px}
+.hero .col p,.hero .col .help{text-shadow:0 1px 2px rgba(25,34,49,.55),0 2px 20px rgba(25,34,49,.75)}
+.intro{font-size:31px;font-weight:500;line-height:1.3;margin:30px 0 58px;color:#fff}
+.ic{width:1em;height:1em;flex:none}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:20px;height:110px;padding:0 66px;border-radius:999px;position:relative;overflow:hidden;cursor:pointer;
+ color:#fff;font-size:42px;font-weight:600;letter-spacing:-.01em;background:linear-gradient(180deg,#D08C9E,#985E6D);
+ box-shadow:0 22px 44px -16px rgba(110,50,70,.95),inset 0 1px 0 rgba(255,255,255,.45),0 0 0 1px rgba(255,255,255,.2);transition:transform .12s,filter .12s}
+.cta:hover{filter:brightness(1.07)}.cta:active{transform:scale(.985)}
+.cta .ok{display:none}.done .cta .ok{display:block}.done .cta .cp{display:none}
+.done .cta{background:rgba(25,34,49,.5);box-shadow:inset 0 0 0 2px #F3EEF0}
+.then{font-size:27px;font-weight:500;margin:58px 0 18px;color:#fff}
+.ais{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.ais a{font-size:22px;font-weight:600;text-decoration:none;padding:12px 28px;border-radius:12px;color:#fff;background:rgba(25,34,49,.5);box-shadow:inset 0 0 0 1.5px rgba(243,238,240,.7)}
+.ais a:hover{background:rgba(25,34,49,.72)}
+.done .ais a{background:#F3EEF0;color:#192231;box-shadow:none}
+.watch{display:inline-flex;align-items:center;gap:16px;margin-top:84px;padding:9px 28px 9px 9px;border-radius:999px;cursor:pointer;
+ font:600 21px "Familjen Grotesk",sans-serif;color:#fff;background:rgba(25,34,49,.55);box-shadow:inset 0 0 0 1px rgba(243,238,240,.3)}
+.watch:hover{background:rgba(25,34,49,.75)}
+.watch .d{width:48px;height:48px;border-radius:50%;background:#F3EEF0;position:relative;flex:none}
+.watch .d::after{content:"";position:absolute;left:19px;top:14px;border-left:15px solid #192231;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.hero .help{display:none;margin-top:26px;font-size:19px}.done .hero .help{display:inline-block}
+.helpbox{width:760px;margin-top:14px;font-size:19px;line-height:1.4;padding:14px 20px 16px;text-align:left;background:rgba(25,34,49,.9);border:1px solid rgba(255,255,255,.25)}
 .helpbox .fb{margin:6px 0 10px;font-size:16px}
 .mini{font:600 18px "Familjen Grotesk",sans-serif;color:var(--ev);background:var(--w);border:0;padding:8px 18px;cursor:pointer}
-.demo{position:absolute;left:920px;top:330px;width:580px;height:362px;margin:0;overflow:hidden;border:1px solid rgba(255,255,255,.3);box-shadow:0 40px 80px -30px rgba(15,20,32,.7);background:url(assets/sky.jpg) 60% 30%/260%}
-.demo .ph{position:absolute;left:44px;top:40px;right:-60px;bottom:-40px;background:var(--glass);border:1px solid rgba(255,255,255,.3)}
-.demo .ph i{position:absolute;left:28px;top:28px;width:150px;height:12px;background:var(--w);opacity:.45}
-.demo .ph b{position:absolute;left:28px;top:64px;background:var(--sun);color:#fff;font-size:40px;line-height:1.05;font-weight:600;letter-spacing:-.02em;padding:14px 18px 18px;width:340px}
-.demo .ph u{position:absolute;left:28px;height:10px;background:var(--w);opacity:.45}
-.demo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.democap{position:absolute;left:920px;top:292px;width:580px;display:flex;justify-content:space-between;align-items:baseline;font-size:19px;opacity:.9}
-.democap .lk{font-size:19px}
+/* the film opens in a window over the page */
+.vd{margin:auto;border:0;padding:0;background:#121927;width:min(1200px,92vw,calc(84vh*1.6));max-height:none;overflow:visible;box-shadow:0 40px 120px -20px rgba(0,0,0,.8);border-radius:14px}
+.vd::backdrop{background:rgba(10,14,24,.78)}
+.vd video{display:block;width:100%;aspect-ratio:16/10;border-radius:14px;background:#121318}
+.vd .x{position:absolute;right:-14px;top:-52px;font:500 36px/1 "Familjen Grotesk",sans-serif;color:#F3EEF0;background:none;border:0;cursor:pointer;padding:6px 14px}
 
 @media (max-width:900px){
- .hero{display:flex;flex-direction:column}.democap{order:2}.demo{order:3}.help{order:4;align-self:flex-start}.helpbox{order:5}
- .hero h1,.intro,.steps,.help,.helpbox,.democap{position:static;width:auto}
- .demo{position:relative;left:0;top:0;width:auto}
- .intro{font-size:20px;margin-bottom:22px}
- .steps{padding:18px 18px 20px}
- .step{grid-template-columns:44px 1fr;gap:14px}.num{width:44px;height:44px;font-size:21px}
- .cta{height:72px;font-size:25px}
- .step p{font-size:20px}.step .note{font-size:15.5px}.ais span{font-size:16px;margin-left:0}.ais{flex-wrap:wrap;gap:8px}.ais a{font-size:17px;padding:8px 16px}
- .help{display:block;margin:22px 0 0;font-size:17px;text-align:left}
- .helpbox{margin-top:12px;font-size:16px}.helpbox .fb{font-size:14.5px}
- .demo{height:auto;aspect-ratio:16/10;margin-top:0}
- .demo .ph{left:20px;top:20px}.demo .ph b{font-size:24px;width:210px;top:44px;left:18px;padding:10px 12px 12px}.demo .ph u{display:none}
- .democap{margin:34px 0 10px;font-size:16px}.democap .lk{font-size:16px}
+ .hero{display:flex;flex-direction:column}
+ .hero .col{position:static}.hero .col::before{display:none}
+ .hero .col h1{width:auto;font-size:52px}
+ .intro{font-size:20px;margin:18px 0 30px}
+ .cta{width:100%;height:76px;padding:0 24px;font-size:26px;gap:14px}
+ .then{font-size:19px;margin:30px 0 12px}
+ .ais{gap:8px}.ais a{font-size:17px;padding:9px 18px}
+ .watch{margin-top:40px;font-size:16px;text-align:left;padding:7px 18px 7px 7px}.watch .d{width:40px;height:40px}.watch .d::after{left:16px;top:12px;border-left-width:12px;border-top-width:8px;border-bottom-width:8px}
+ .hero .help{font-size:16px;margin-top:20px}
+ .helpbox{width:auto;font-size:16px}.helpbox .fb{font-size:14.5px}
+ .vd .x{right:0;top:-48px}
 }
 
 .lk{font:inherit;color:inherit;background:none;border:0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:0}
