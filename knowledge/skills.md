@@ -92,4 +92,4 @@ Emil has left some things out on purpose. This is a public page, and parts of hi
 ## Spoken languages
 
 - Swedish: native
-- English: very good, spoken and written
+- English: very good, spoken and written; Cambridge Certificate in Advanced English (CAE) at level C1

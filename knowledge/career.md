@@ -150,6 +150,12 @@ A five-year engineering master's (300 ECTS credits); mechatronics joins mechanic
 
 Group leader on the Stridsvagn 122, the main battle tank. Swedish Armed Forces, Södra skånska regementet (P 7).
 
+## Cambridge English: Advanced (CAE), University of Cambridge
+
+2017
+
+Certificate in Advanced English (CAE), level C1. Cambridge English, University of Cambridge.
+
 ## Upper-secondary school, S:t Petri
 
 2014 to 2017
