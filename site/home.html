@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Emil: a CV you can ask questions</title>
+<meta name="description" content="Emil Hermansson's CV, made to be explored through your own AI assistant. Copy the prompt, paste it into your AI and ask.">
+<link rel="canonical" href="{{base}}/">
+{{verify}}<link rel="stylesheet" href="page.css">
+<script>(function(d){d.style.setProperty('--k',d.clientWidth/1600);d.classList.add('js');
+try{if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!sessionStorage.getItem('intro'))d.classList.add('boot')}catch(e){}
+setTimeout(function(){d.classList.remove('boot')},9000)})(document.documentElement)</script>
+</head>
+<body data-prompt="{{prompt}}">
+<main>
+<div class="heroFit"><section class="hero">
+ <div class="top"><span>Ask Emil</span><a href="https://www.linkedin.com/in/emil-hermansson">LinkedIn</a></div>
+ <div class="col">
+  <a class="new rev" href="#mcp"><b>New</b>Connect your AI to Emil's MCP server<span aria-hidden="true">&rarr;</span></a>
+  <div class="head"><h1>A CV you can ask questions</h1>
+  <p class="intro">Ask your own AI about Emil Hermansson.</p></div>
+  <div class="acts rev"><button class="cta" data-copy="prompt"><svg class="ic cp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4.5A1.5 1.5 0 0 1 3 13.5v-9A1.5 1.5 0 0 1 4.5 3h9A1.5 1.5 0 0 1 15 4.5V5"/></svg><svg class="ic ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg><span class="bl">Copy the prompt</span></button>
+  <button class="chatcta" type="button"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/></svg>Chat about Emil</button></div>
+  <p class="then rev">Then paste it into your AI</p>
+  <div class="ais rev"><a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a></div>
+  <button class="watch rev" aria-haspopup="dialog"><span class="d" aria-hidden="true"></span>Curious how this works? Watch the 30-second explanation</button>
+  <button class="help lk" aria-expanded="false" aria-controls="helpbox">Did your AI say it can't open the link?</button>
+  <div class="helpbox" id="helpbox" hidden><p>Some AIs refuse to open new websites. Paste this address into the same chat instead. It holds the same text.</p>
+   <p class="fb">{{fallback}}</p><button class="mini" data-copy="fallback">Copy the address</button></div>
+ </div>
+</section></div><div class="paper"><section class="mcp" id="mcp">
+ <div class="mtext"><p class="lab"><b class="tag">New</b>An MCP server</p>
+ <h2>Skip the prompt. Connect your AI to Emil.</h2>
+ <p>Add Emil's MCP server to your AI assistant once, and it can list, read and search his record by itself, in any chat. No sign-in, read-only and free.</p>
+ <button class="lk tryit" type="button">Or try it here first: the chat on this page uses the same server.</button></div>
+ <div class="mcard">
+  <p class="k">Server address</p>
+  <div class="addr"><code>https://api.emil-hermansson.com/mcp</code><button class="mini" data-copy="mcp" data-text="https://api.emil-hermansson.com/mcp">Copy</button></div>
+  <dl>
+   <dt>Claude</dt><dd>Settings &rsaquo; Connectors &rsaquo; Add custom connector, and paste the address.</dd>
+   <dt>ChatGPT</dt><dd>In developer mode, add a connector with the address and no authentication.</dd>
+   <dt>Claude Code</dt><dd><div class="addr"><code class="cmd">claude mcp add --transport http ask-emil \
+  https://api.emil-hermansson.com/mcp</code><button class="mini" data-copy="cmd" data-text="claude mcp add --transport http ask-emil https://api.emil-hermansson.com/mcp">Copy</button></div></dd>
+  </dl>
+ </div></section>
+ <section class="short">
+ <p class="lab">Emil in short</p>
+ <p class="sum">Emil Hermansson is a senior software engineer and entrepreneur in Stockholm. He builds AI systems that a company can rely on, has led a team of 12 engineers while he kept coding, and has built a game studio as code, where AI agents work as a full team under his architecture and quality gates.</p>
+ <div class="years"><span style="left:0%">2017</span><span style="left:10%">2018</span><span style="left:20%">2019</span><span style="left:30%">2020</span><span style="left:40%">2021</span><span style="left:50%">2022</span><span style="left:60%">2023</span><span style="left:70%">2024</span><span style="left:80%">2025</span><span style="left:90%">2026</span><span class="now">now</span></div>
+ <div class="chart">
+  <div class="r"><div><h3>Klarna</h3><p>Senior software engineer</p></div><div class="lane"><div class="b now" style="left:90%;width:10%"></div><span class="t" style="right:11.2%">since 2026</span></div></div>
+  <div class="r"><div><h3>Cluring Studios</h3><p>Co-founder and CEO, on the side</p></div><div class="lane"><div class="b now side" style="left:90%;width:10%"></div><span class="t" style="right:11.2%">since 2026</span></div></div>
+  <div class="r"><div><h3>Axis Communications</h3><p>Firmware and backend, Rust and C</p></div><div class="lane"><div class="b pt" style="left:50%;width:10%"></div><span class="t" style="right:51.5%">part-time</span><div class="b" style="left:60%;width:30%"></div><div class="lead" style="left:70%;width:20%"></div><span class="leadt" style="left:72%">Team lead, 12 engineers</span></div></div>
+  <div class="r"><div><h3>Kinquis</h3><p>Founder, a side business</p></div><div class="lane"><div class="b side" style="left:50%;width:20%"></div></div></div>
+  <div class="r"><div><h3>Lund University</h3><p>M.Sc. mechanical engineering, mechatronics</p></div><div class="lane"><div class="b" style="left:10%;width:50%"></div></div></div>
+  <div class="r"><div><h3>Military training</h3><p>Group leader, Stridsvagn 122 tank</p></div><div class="lane"><div class="b" style="left:0;width:10%"></div></div></div>
+ </div>
+ <p class="lab" style="display:block">Skills, newest on top</p>
+ <div class="st">
+  <div style="background:var(--orange)"><b>LLM systems</b><span>agents, MCP, evaluation</span><i>Klarna, Cluring Studios</i></div>
+  <div style="background:var(--peach)"><b>Full-stack</b><span>Java, TypeScript, React, Kafka</span><i>Klarna</i></div>
+  <div style="background:var(--dark);color:var(--light)"><b>Firmware</b><span>Rust, C, embedded Linux</span><i>Axis</i></div>
+ </div></section>
+ <section class="close"><p class="lab" style="display:block">Questions to try</p>
+ <ul class="qs"><li><button type="button" data-ask>How did he build a game studio out of AI agents?</button></li><li><button type="button" data-ask>How does he make LLM output reliable?</button></li><li><button type="button" data-ask>How does he split the work between AI and people?</button></li><li><button type="button" data-ask>What is the hardest technical problem he has solved?</button></li><li><button type="button" data-ask>What did he change when he became team lead?</button></li></ul>
+ <p class="qnote">Click one to ask the chat on this page, or copy the prompt and ask your own AI.</p>
+ <button class="copy" data-copy="prompt">Copy the prompt</button><p class="go2">Now paste it into your AI:<a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a><a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a></p></section>
+ <section class="how" id="how"><p class="lab" style="display:block">How it works</p>
+ <h2>What happens after you press send</h2>
+ <p class="howp">Your AI opens Emil's pages on the web, sees what is there, reads what it needs and writes the answer. Nothing is installed and nothing is sent to Emil.</p>
+ <div class="howv"><video controls playsinline preload="none" poster="assets/poster-how.jpg" aria-label="A silent film, about 30 seconds: the prompt is copied and pasted into an AI app; the AI company's servers open Emil's pages, see the list of pages, pick one, read it and send the answer back."><source src="assets/film-how.webm" type="video/webm"><source src="assets/film-how.mp4" type="video/mp4"></video></div></section></div>
+<footer><div class="fl"><p class="fh">Read it yourself</p><nav><a href="{{base}}/who-is-emil">Who is Emil</a><a href="{{base}}/profile">Profile</a><a href="{{base}}/career">Career</a><a href="{{base}}/skills">Skills</a><a href="{{base}}/personality">Personality</a><a href="{{base}}/ai-playbook">AI playbook</a><a href="{{base}}/fit-check">Fit check</a><a href="{{base}}/interview">Interview</a><a href="{{base}}/find-the-thread">Find the thread</a></nav></div>
+<div class="fr"><p class="fh">Contact</p><nav><a href="https://www.linkedin.com/in/emil-hermansson">Emil on LinkedIn</a><a href="#mcp">MCP server</a></nav>
+<p class="disc2">This is put together with AI from Emil's own material. It is probably right, but AI can make mistakes, so check anything important with Emil.</p></div></footer>
+</main>
+<dialog class="vd" id="film" aria-label="How it works"><button class="x" aria-label="Close">&times;</button><video controls playsinline preload="none" poster="assets/poster-how.jpg" aria-label="A silent film, about 30 seconds: the prompt is copied and pasted into an AI app; the AI company's servers open Emil's pages, see the list of pages, pick one, read it and send the answer back."><source src="assets/film-how.webm" type="video/webm"><source src="assets/film-how.mp4" type="video/mp4"></video></dialog>
+<p class="sr" id="say" role="status" aria-live="polite"></p>
+<script src="page.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "ask-emil-worker",
+  "description": "Emil's record as an MCP server, on Cloudflare Workers",
+  "scripts": {
+    "test": "node --disallow-code-generation-from-strings --test test/*.test.ts",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "tsc",
+    "inspect": "npx @modelcontextprotocol/inspector"
+  },
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.9",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
+  },
+  "private": true,
+  "type": "module"
+}

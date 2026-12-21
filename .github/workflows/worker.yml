@@ -1,0 +1,56 @@
+name: MCP server
+
+# Tests the Worker in worker/ (the MCP server and the home page chat) and deploys it to Cloudflare (https://api.emil-hermansson.com) when the Worker or
+# the public pages change. Runs only in the public repository, so only the public pages can ever be deployed.
+# Deploying needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID. Without them it only tests.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "worker/**"
+      - "knowledge/**"
+      - "site/site.json"
+      - ".github/workflows/worker.yml"
+  workflow_dispatch:
+    inputs:
+      questions:
+        description: Questions for the live check, separated by |, instead of the standard set
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: worker
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    if: github.repository == 'EmilHermanssonOnGit/ask-emil'
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      WRANGLER_SEND_METRICS: "false"
+    defaults:
+      run:
+        working-directory: worker
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: worker/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - run: npm test
+      - name: Deploy to Cloudflare
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: npx wrangler deploy
+      # Started by hand (Run workflow): ask the live chat a few questions; the answers show as notes on the run.
+      - name: Ask the live chat
+        if: github.event_name == 'workflow_dispatch' && env.CLOUDFLARE_API_TOKEN != ''
+        env:
+          QUESTIONS: ${{ inputs.questions }}
+        run: sleep 15 && node test/ask-live.ts

@@ -1,0 +1,16 @@
+// The Worker behind https://api.emil-hermansson.com. Deployed by .github/workflows/worker.yml from the public repository.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ask-emil",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // The Markdown pages are put into the Worker as text.
+  "rules": [{ "type": "Text", "globs": ["**/*.md"], "fallthrough": true }],
+  // The chat's model runs on Workers AI: free up to a daily allowance, after which it answers "used up" (no charge on the free plan).
+  "ai": { "binding": "AI" },
+  // At most 8 chat questions a minute from one address.
+  "ratelimits": [{ "name": "CHAT_LIMIT", "namespace_id": "1001", "simple": { "limit": 8, "period": 60 } }],
+  "routes": [{ "pattern": "api.emil-hermansson.com", "custom_domain": true }],
+  "workers_dev": true,
+  "observability": { "enabled": true }
+}
